@@ -19,13 +19,13 @@ Nobody waits at the bottom of the cliff until every piece of protection is in pl
 
 And nobody climbs alone. Someone stands at the bottom holding the other end of the rope, watching every move, ready to catch the fall and, occasionally, to shout "are you sure about that piece?" (The exception is free soloing: no rope, no partner, no protection. Alex Honnold does it. Alex Honnold should not be the role model for your release process.)
 
-## A question that came up
+## Not a speed limit
 
-Since publishing [Mind the Plumbing]({% post_url 2026-11-23-mind-the-plumbing %}), one question came up that I keep turning over: do your practices have to mature before you can adopt AI, or can adopting AI help them mature?
+After I published [Mind the Plumbing]({% post_url 2026-11-23-mind-the-plumbing %}), an acquaintance raised a question I'd touched on in that post, but clearly hadn't expanded on enough: do your practices have to mature before you can adopt AI, or can adopting AI help them mature?
 
-It's a fair challenge, because that post could be read as "fix your plumbing first, then turn up the flow." If that's the rule, most teams will be waiting at the bottom of the cliff for a very long time. That was never what I meant. The strongest version of my position was to hold back on handing your *delivery* to agents until your foundations can carry it, not to hold back on AI. In the meantime, I suggested pointing AI at the foundations you're shortest on.
+The short answer is the second, and I did say so: point AI at the foundations you're shortest on. But one line near the end of a long post is easy to miss, and without it, the rest can read like "fix your plumbing first, and then you're allowed to turn up the flow", as if I'm standing at the bottom of the cliff with a clipboard, checking everyone's harness. The conversation around AI has a habit of sorting every opinion into "for" or "against", and caution tends to get filed under "against". But the foundations were never meant to slow anyone down. They're what let you go faster without falling off.
 
-This post is about what that looks like in practice. My answer to the question is: climb, and place protection as you go.
+So let me expand on that line. My answer is: climb, and place protection as you go.
 
 ## Pitch by pitch
 
