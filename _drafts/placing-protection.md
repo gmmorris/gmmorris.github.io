@@ -1,0 +1,110 @@
+---
+layout: post
+title: "Placing Protection"
+subtitle: "Using AI to build the foundations it depends on"
+categories: [Agentic-Extreme-Programming]
+tags: [extreme programming, lean, DORA, Agentic Engineering]
+icon: seedling
+description: "Do your practices have to mature before you can adopt AI, or can adopting AI help them mature? Like a lead climber, you place protection as you go, and nobody can place it for you."
+# TODO: banner image
+# image-desc: ""
+# image: "/images/banners/"
+# image-desc-link: "/images/banners/"
+---
+A lead climber doesn't start a route with the protection already in place. They tie into the rope, climb a few metres, and place a piece of gear in the rock: a cam in a crack, a nut wedged behind a flake. They clip the rope through it, and climb on. If they fall, they fall as far as that last piece, not all the way to the ground.
+
+Every piece they place is what makes the next stretch worth attempting. And the further a climber goes above their last piece, the longer and harder any fall becomes. Climbers have a name for that stretch: being *run out*.
+
+Nobody waits at the bottom of the cliff until every piece of protection is in place. That isn't how you get up a route. But nobody sensible climbs a hundred metres without placing any, either.
+
+## A question that came up
+
+Since publishing [Mind the Plumbing]({% post_url 2026-11-23-mind-the-plumbing %}), one question came up that I keep turning over: do your practices have to mature before you can adopt AI, or can adopting AI help them mature?
+
+It's a fair challenge, because that post could be read as "fix your plumbing first, then turn up the flow." If that's the rule, most teams will be waiting at the bottom of the cliff for a very long time. That was never what I meant. The strongest version of my position was to hold back on handing your *delivery* to agents until your foundations can carry it, not to hold back on AI. In the meantime, I suggested pointing AI at the foundations you're shortest on.
+
+This post is about what that looks like in practice. My answer to the question is: climb, and place protection as you go.
+
+## Pitch by pitch
+
+In the last post, I mapped the confidences a team needs against how much it hands to agents, from autocomplete at the centre to autonomous agents in the cloud at the edge.
+
+![The confidences placed on five rings of agentic engineering, from autocomplete at the centre to agents in the cloud at the edge, each on the ring where agents start to depend on it](/images/2026/11/mind-the-plumbing-agentic.svg)
+
+Read those rings as pitches on a climb. Each pitch is a level of adoption you can work at safely, given the protection below you. And each one is also where you place the protection you'll need for the next.
+
+A word of warning before the route description: it's *my* route. Your rock is different from mine, and so is your gear. More on that below.
+
+### First pitch: autocomplete and chat
+
+**What you can hand over:** suggestions you accept line by line, and questions you'd otherwise ask a colleague.
+
+**The protection to place:** shared understanding. Ask an agent to explain the module nobody remembers writing, then check its explanation with the team; the conversation about where it got things wrong is often worth more than the explanation. Turn the decisions you discuss into Architecture Decision Records while they're fresh. Map where the boundaries in your system are, and where changes tend to ripple. And practise rejecting suggestions out loud: a team that's comfortable saying "no, that's wrong" to an autocomplete is building the habit it'll need when the agent is writing whole features.
+
+*Protection placed:* "We all know why it works this way", "I can say when something's wrong", and the beginnings of "I can hold a whole change in my head".
+
+### Second pitch: an agent in the IDE
+
+**What you can hand over:** whole changes, as long as you read every one.
+
+**The protection to place:** a test suite you trust. Point the agent at the legacy code everyone avoids and have it write characterisation tests, with mutation testing to prove they actually catch something. Keep the agent that writes the tests separate from the one that writes the code. And before you give it any more reach, set up the environment it works in: least privilege, no production credentials, the access you'd give a new joiner on their first day.
+
+*Protection placed:* "I can change this without fear" and "Nothing I do reaches production by accident".
+
+### Third pitch: an agent that runs your tools
+
+**What you can hand over:** running tests, scripts and commands on its own, inside the guardrails you've just built.
+
+**The protection to place:** the path to production. Use the agent to automate the deploy that still needs a particular person, to codify environments as infrastructure, and to build seeded data with the shape of production. Add smoke tests that tell you a release is healthy without anyone clicking around.
+
+*Protection placed:* "Whatever I finish today can go live today" and "I can spin up the whole system in minutes".
+
+### Fourth pitch: agents in the background
+
+**What you can hand over:** several pieces of work in parallel, while you get on with something else.
+
+**The protection to place:** recovery and learning. Build feature flags, observability and rollbacks that are boring. Use agents to build throwaway prototypes whose only job is to start a conversation with a customer. And start reviewing your agent workflows in retrospectives, because this is the pitch where everyone's habits begin to drift apart.
+
+*Protection placed:* "If I'm wrong, I can undo it in minutes", "If we're off track, we'll find out fast", and "We'll be better next week than we were last week".
+
+### Fifth pitch: agents in the cloud
+
+**What you can hand over:** whole pieces of work, end to end, with less and less supervision.
+
+**The protection to place:** more of the same, because the rock keeps changing. This is the pitch where the tools move fastest, and where yesterday's protection is most likely to have worked loose.
+
+## Don't get run out
+
+The order matters less than the rule underneath it. **Never climb too far above your last piece of protection.**
+
+A team that hands background agents its delivery before it can roll back in minutes is run out. So is a team running agents with production credentials because setting up proper access felt like a chore. They may get away with it for a while. Climbers who are run out often do. But when they fall, they fall a long way, and the fall takes things with it.
+
+The good news is that you rarely need to stop climbing to place protection. Almost every piece I've described can be placed *with* the agents you're already using. That's the whole point: your AI adoption doesn't have to be capped by the maturity of your practices, if you use it to mature them.
+
+## The gear doesn't place itself
+
+This is the part I most want to land, because without it, everything above becomes another confident prescription.
+
+None of this works on its own.
+
+**A practice without the why doesn't hold.** You can have an agent default to short-lived branches, but if the team doesn't understand why short-lived branches matter, they'll quietly work around them the first time it's inconvenient. A piece of protection placed without understanding is a piece that pulls out of the rock when you fall on it.
+
+**Agents don't police themselves.** It's tempting to think you could encode your practices in skills and instructions and let the agents keep everyone honest. From what I'm seeing in practice, those instructions are surprisingly weak against what a model gravitates towards from its training. Instructions nudge, but training pulls.
+
+**And there's no single right way to enforce.** There's a deeper assumption hiding in the idea that agents could enforce good practice for us: that we all agree on what good practice is. In my experience, we don't, and that's not a failing. I don't think my way is the only way, and I'm certainly not expecting the engineers building these tools to adopt the practices that happen to work best for my teams. If there were one objectively right way to build software, we'd have converged on it decades ago. We haven't, and not because we're stupid. Different contexts call for different practices, and sometimes even for different goals. "Ship it today" means something very different for packaged software, as at Elastic, than for software as a service, as at Unruly or NatureMetrics.
+
+Take a highly regulated business. Some of the practices it relies on are more likely to produce a worse result for the customer: DORA's research has long found that heavyweight external change approval slows teams down without making their changes any safer. <!-- VERIFY: exact Accelerate/DORA wording on change approval, and add link --> But those practices produce a result the business can defend in front of a regulator, and staying in business means staying aligned with the regulator. Regulations aim to protect people, but they're written by people too, and they don't always line up with what's best for the customer in front of you. A team in that position isn't doing it wrong. It's optimising for something different.
+
+Hand the enforcing to the tools, and you're quietly adopting someone else's defaults, shaped for nobody's context in particular.
+
+Climbers know this instinctively. Every route is different rock: a crack that takes cams beautifully, a slab that takes nothing at all. Nobody can tell you in advance exactly which gear to place where. Someone has to look at the rock in front of them and decide.
+
+## Where I've got to
+
+So yes, I think adopting AI can help your practices mature, and I'd go further: it's one of the best tools you have for doing it. You don't have to wait at the bottom of the cliff.
+
+But it isn't either/or. Agents can help you place the protection, and they can help keep it in place. What they can't do is decide where it goes. That takes a team that has thought about the practices it uses, and why, in its own context, and invests in that understanding, whether it's taught or the team teaches itself.
+
+In the end, every piece of protection on the route was placed by someone's judgement. Which is exactly where I want to go next.
+
+Climb on.
