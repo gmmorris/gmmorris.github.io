@@ -33,6 +33,8 @@ In the last post, I mapped the confidences a team needs against how much it hand
 
 ![The confidences placed on five rings of agentic engineering, from autocomplete at the centre to agents in the cloud at the edge, each on the ring where agents start to depend on it](/images/2026/11/mind-the-plumbing-agentic.svg)
 
+It's easy to read that diagram as a set of gates: collect the right confidences, and only then are you allowed out to the next ring. That's on me. A map of what each level depends on says nothing about how you get there, and the answer is that you get there by using the ring you're on.
+
 Read those rings as pitches on a climb. Each pitch is a level of adoption you can work at safely, given the protection below you. And each one is also where you place the protection you'll need for the next.
 
 Two words of warning before the route description. It's *my* route: your rock is different from mine, and so is your gear. And the order isn't a rule. More on both below.
