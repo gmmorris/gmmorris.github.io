@@ -61,7 +61,9 @@ Two words of warning before the route description. It's *my* route: your rock is
 
 **What you can hand over:** running tests, scripts and commands on its own, inside the guardrails you've just built.
 
-**The protection to place:** the path to production. Use the agent to automate the deploy that still needs a particular person, to codify environments as infrastructure, and to build seeded data with the shape of production. Add smoke tests that tell you a release is healthy without anyone clicking around.
+**What gets riskier:** the agent stops writing and starts acting. Once it can run a whole process end to end (write the code, commit it, push it), it also tends to go well beyond the scope of what you asked for. You wanted a bug fixed; you got the bug fixed, three files refactored and a dependency upgraded, all in one confident push. Each extra change is one more decision nobody asked for, and the bigger the change, the harder it is to see what's in it.
+
+**The protection to place:** the path to production. Use the agent to automate the deploy that still needs a particular person, to codify environments as infrastructure, and to build seeded data with the shape of production. Add smoke tests that tell you a release is healthy without anyone clicking around. And make small changes the default: a path to production built for small, frequent changes makes a sprawling agent change stick out like a sore thumb.
 
 *Protection placed:* "Whatever I finish today can go live today" and "I can spin up the whole system in minutes".
 
@@ -69,13 +71,17 @@ Two words of warning before the route description. It's *my* route: your rock is
 
 **What you can hand over:** several pieces of work in parallel, while you get on with something else.
 
-**The protection to place:** recovery and learning. Build feature flags, observability and rollbacks that are boring. Use agents to build throwaway prototypes whose only job is to start a conversation with a customer. And start reviewing your agent workflows in retrospectives, because this is the pitch where everyone's habits begin to drift apart.
+**What gets riskier:** you're no longer watching. Problems surface after the fact, and some don't surface at all. Kent Beck has [pointed out](https://newsletter.kentbeck.com/p/features-and-options-revisited) that left to themselves, agents focus on features and quietly spend the optionality that keeps a system easy to change. With one agent in front of you, you can catch that. With several working in the background, the features pile up, and the options drain away where nobody is looking.
+
+**The protection to place:** recovery and learning. Build feature flags, observability and rollbacks that are boring. Use agents to build throwaway prototypes whose only job is to start a conversation with a customer. Make tidying part of the work, owned by people, so the agents' features don't spend all your options. And start reviewing your agent workflows in retrospectives, because this is the pitch where everyone's habits begin to drift apart.
 
 *Protection placed:* "If I'm wrong, I can undo it in minutes", "If we're off track, we'll find out fast", and "We'll be better next week than we were last week".
 
 ### Fifth pitch: agents in the cloud
 
 **What you can hand over:** whole pieces of work, end to end, with less and less supervision.
+
+**What gets riskier:** a change can reach your customers before any person has looked at it. Everything that could go wrong on the earlier pitches can now go wrong in production, at machine speed, in someone's name.
 
 **The protection to place:** more of the same, because the rock keeps changing. This is the pitch where the tools move fastest, and where yesterday's protection is most likely to have worked loose.
 
