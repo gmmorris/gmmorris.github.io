@@ -23,7 +23,7 @@ And nobody climbs alone. Someone stands at the bottom holding the other end of t
 
 After I published [Mind the Plumbing]({% post_url 2026-11-23-mind-the-plumbing %}), an acquaintance raised a question I'd touched on in that post, but clearly hadn't expanded on enough: do your practices have to mature before you can adopt AI, or can adopting AI help them mature?
 
-My instinct is that it's the latter, and I did say as much: point AI at the foundations you're shortest on. In fact, some of the best uses of AI I've seen have been in "digging the sewers", using agents to build the very foundations that let a team go further. The conversation around AI has a habit of sorting every opinion into "for" or "against", and caution tends to get filed under "against". But the foundations were never meant to slow anyone down. They're what let you go faster without falling off.
+My instinct is that it's the latter, and I did say as much: point AI at the foundations you're shortest on. In fact, some of the best uses of AI I've seen have been in bolting the route: using agents to drill in the very anchors that let the whole team climb higher. The conversation around AI has a habit of sorting every opinion into "for" or "against", and caution tends to get filed under "against". But the foundations were never meant to slow anyone down. They're what let you go faster without falling off.
 
 So let me expand on that line. My answer is: climb, and place protection as you go.
 
