@@ -33,7 +33,7 @@ In the last post, I mapped the confidences a team needs against how much it hand
 
 Read those rings as pitches on a climb. Each pitch is a level of adoption you can work at safely, given the protection below you. And each one is also where you place the protection you'll need for the next.
 
-A word of warning before the route description: it's *my* route. Your rock is different from mine, and so is your gear. More on that below.
+Two words of warning before the route description. It's *my* route: your rock is different from mine, and so is your gear. And the order isn't a rule. More on both below.
 
 ### First pitch: autocomplete and chat
 
@@ -72,6 +72,14 @@ A word of warning before the route description: it's *my* route. Your rock is di
 **What you can hand over:** whole pieces of work, end to end, with less and less supervision.
 
 **The protection to place:** more of the same, because the rock keeps changing. This is the pitch where the tools move fastest, and where yesterday's protection is most likely to have worked loose.
+
+## Ordered by risk, not by prerequisite
+
+The pitches come in an order, so it's worth being clear about what that order means. It's an order of risk. Autocomplete is about the lowest-risk way there is to use AI; an autonomous agent making decisions in the cloud is about the highest. Each confidence sits on the pitch where that level of risk starts to depend on it.
+
+That isn't the same as saying you have to place them in that order. If you're leading a team from autocomplete to autonomous agents, step by step, this is roughly the order I'd tackle them in. But in your context, a confidence further up the route might matter more than one lower down, and there's often a good case for tackling it first. The high-risk confidences aren't only about AI. Undoing a change in minutes, or knowing nothing reaches production by accident, matters every time you release software, whoever, or whatever, wrote it. Place that protection early, and it pays off long before an agent ever needs it.
+
+In fact, an autonomous agent isn't so different from an autonomous engineer. The protection that lets you trust one is largely the protection that lets you trust the other. There's one important difference, and it's captured in a line [attributed to a 1979 IBM training slide](https://simonwillison.net/2025/Feb/3/a-computer-can-never-be-held-accountable/): *"A computer can never be held accountable, therefore a computer must never make a management decision."* You can't hold an agent accountable. When an agent makes a decision in the cloud, it makes it in someone's name, and if you're the most senior person in the room, that someone is you. In recent years, I've often been the most senior person in the room, and that's the lens I look at all of this through.
 
 ## Don't get run out
 
