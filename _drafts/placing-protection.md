@@ -5,7 +5,7 @@ subtitle: "Using AI to build the foundations it depends on"
 categories: [Agentic-Extreme-Programming]
 tags: [extreme programming, lean, DORA, Agentic Engineering]
 icon: seedling
-description: "Do your practices have to mature before you can adopt AI, or can adopting AI help them mature? Like a lead climber, you place protection as you go, and nobody can place it for you."
+description: "Do your practices have to mature before you can adopt AI, or can adopting AI help them mature? Like a lead climber, you place protection as you go, with a partner holding the rope. Climbing solo is for Alex Honnold."
 # TODO: banner image
 # image-desc: ""
 # image: "/images/banners/"
@@ -16,6 +16,8 @@ A lead climber doesn't start a route with the protection already in place. They 
 Every piece they place is what makes the next stretch worth attempting. And the further a climber goes above their last piece, the longer and harder any fall becomes. Climbers have a name for that stretch: being *run out*.
 
 Nobody waits at the bottom of the cliff until every piece of protection is in place. That isn't how you get up a route. But nobody sensible climbs a hundred metres without placing any, either.
+
+And nobody climbs alone. Someone stands at the bottom holding the other end of the rope, watching every move, ready to catch the fall and, occasionally, to shout "are you sure about that piece?" (The exception is free soloing: no rope, no partner, no protection. Alex Honnold does it. Alex Honnold should not be the role model for your release process.)
 
 ## A question that came up
 
@@ -96,6 +98,8 @@ This is the part I most want to land, because without it, everything above becom
 None of this works on its own.
 
 **A practice without the why doesn't hold.** You can have an agent default to short-lived branches, but if the team doesn't understand why short-lived branches matter, they'll quietly work around them the first time it's inconvenient. A piece of protection placed without understanding is a piece that pulls out of the rock when you fall on it.
+
+**Nobody should climb alone.** In XP, the belayer is your pair: the person watching the piece you've just placed and saying "I wouldn't put my weight on that." Pairing is how the why gets questioned, explained and passed on while the work is happening. An agent can carry the rack all day, but it can't hold the rope, because it can't be held accountable for dropping you.
 
 **Agents don't police themselves.** It's tempting to think you could encode your practices in skills and instructions and let the agents keep everyone honest. From what I'm seeing in practice, those instructions are surprisingly weak against what a model gravitates towards from its training. Instructions nudge, but training pulls.
 
