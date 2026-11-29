@@ -13,7 +13,7 @@ description: "Do your practices have to mature before you can adopt AI, or can a
 ---
 A lead climber doesn't start a route with the protection already in place. They tie into the rope, climb a few metres, and place a piece of gear in the rock: a cam in a crack, a nut wedged behind a flake. They clip the rope through it, and climb on. If they fall, they fall as far as that last piece, not all the way to the ground.
 
-Every piece they place is what makes the next stretch worth attempting. And the further a climber goes above their last piece, the longer and harder any fall becomes. Climbers have a name for that stretch: being *run out*.
+Every piece they place is what makes the next stretch worth attempting. And the further a climber goes above their last piece, the longer and harder any fall becomes.
 
 Nobody waits at the bottom of the cliff until every piece of protection is in place. That isn't how you get up a route. But nobody sensible climbs a hundred metres without placing any, either.
 
@@ -83,11 +83,11 @@ That isn't the same as saying you have to place them in that order. If you're le
 
 In fact, an autonomous agent isn't so different from an autonomous engineer. The protection that lets you trust one is largely the protection that lets you trust the other. There's one important difference, and it's captured in a line [attributed to a 1979 IBM training slide](https://simonwillison.net/2025/Feb/3/a-computer-can-never-be-held-accountable/): *"A computer can never be held accountable, therefore a computer must never make a management decision."* You can't hold an agent accountable. When an agent makes a decision in the cloud, it makes it in someone's name, and if you're the most senior person in the room, that someone is you. In recent years, I've often been the most senior person in the room, and that's the lens I look at all of this through.
 
-## Don't get run out
+## Don't climb too far above your gear
 
 The order matters less than the rule underneath it. **Never climb too far above your last piece of protection.**
 
-A team that hands background agents its delivery before it can roll back in minutes is run out. So is a team running agents with production credentials because setting up proper access felt like a chore. They may get away with it for a while. Climbers who are run out often do. But when they fall, they fall a long way, and the fall takes things with it.
+A team that hands background agents its delivery before it can roll back in minutes is a long way above its last piece. So is a team running agents with production credentials because setting up proper access felt like a chore. They may get away with it for a while. Climbers often do, right up until they don't. But when they fall, they fall a long way, and the fall takes things with it.
 
 The good news is that you rarely need to stop climbing to place protection. Almost every piece I've described can be placed *with* the agents you're already using. That's the whole point: your AI adoption doesn't have to be capped by the maturity of your practices, if you use it to mature them.
 
