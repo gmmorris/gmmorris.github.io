@@ -51,6 +51,8 @@ Two words of warning before the route description. It's *my* route: your rock is
 
 **What you can hand over:** whole changes, as long as you read every one.
 
+**What gets riskier:** with autocomplete, you make every decision; the machine just types faster. Once an agent writes whole changes, it starts making decisions for you: how to structure the code, which edge cases matter, what "done" means. Those decisions arrive fluent and plausible, and [we're inclined to adopt an agent's lean as our own]({% post_url 2026-11-08-whose-decision-was-that-anyway %}). Reading every change only protects you if you understand the system well enough to spot a wrong decision, and you're comfortable saying so. That's exactly the protection you placed on the first pitch.
+
 **The protection to place:** a test suite you trust. Point the agent at the legacy code everyone avoids and have it write characterisation tests, with mutation testing to prove they actually catch something. Keep the agent that writes the tests separate from the one that writes the code. And before you give it any more reach, set up the environment it works in: least privilege, no production credentials, the access you'd give a new joiner on their first day.
 
 *Protection placed:* "I can change this without fear" and "Nothing I do reaches production by accident".
