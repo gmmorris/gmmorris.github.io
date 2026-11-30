@@ -105,21 +105,21 @@ The good news is that you rarely need to stop climbing to place protection. Almo
 
 ## The gear doesn't place itself
 
-This is the part I most want to land, because without it, everything above becomes another confident prescription.
+This is the part I most want to land, because without it, everything above becomes another confident prescription: **We can't use agents to force teams to mature their practices.**
 
-None of this works on its own.
+None of this works on its own. 
 
-**A practice without the why doesn't hold.** You can have an agent default to short-lived branches, but if the team doesn't understand why short-lived branches matter, they'll quietly work around them the first time it's inconvenient. A piece of protection placed without understanding is a piece that pulls out of the rock when you fall on it.
+**A practice without the why doesn't hold.** You can have an agent default to short-lived branches, but if the team doesn't understand why short-lived branches matter, they'll work around them the first time it's inconvenient. A piece of protection placed without understanding is a piece that pulls out of the rock when you fall on it.
 
-**Nobody should climb alone.** In XP, the belayer is your pair: the person watching the piece you've just placed and saying "I wouldn't put my weight on that." Pairing is how the why gets questioned, explained and passed on while the work is happening. An agent can carry the rack all day, but it can't hold the rope, because it can't be held accountable for dropping you.
+**Nobody should climb alone.** In XP, the belayer is your pair: the person watching the piece you've just placed and saying "I wouldn't put my weight on that." Pairing (and code reviews, I suppose) is how the *why* gets questioned, explained and passed on while the work is happening. An agent can carry the rack all day, but it can't hold the rope, because it can't be held accountable for dropping you.
 
-**Agents don't police themselves.** It's tempting to think you could encode your practices in skills and instructions and let the agents keep everyone honest. From what I'm seeing in practice, those instructions are surprisingly weak against what a model gravitates towards from its training. Instructions nudge, but training pulls.
+**Agents don't police themselves.** It's tempting to think you could encode your practices in skills and instructions and let the agents keep everyone honest. From what I'm seeing in practice, and hearing from colleagues in the AI security space, those instructions are surprisingly weak against what a model gravitates towards from its training. *Instructions nudge, but training pulls.*
 
-**And there's no single right way to enforce.** There's a deeper assumption hiding in the idea that agents could enforce good practice for us: that we all agree on what good practice is. In my experience, we don't, and that's not a failing. I don't think my way is the only way, and I'm certainly not expecting the engineers building these tools to adopt the practices that happen to work best for my teams. If there were one objectively right way to build software, we'd have converged on it decades ago. We haven't, and not because we're stupid. Different contexts call for different practices, and sometimes even for different goals. "Ship it today" means something very different for packaged software, as at Elastic, than for software as a service, as at Unruly or NatureMetrics.
+**And there's no single right way to enforce.** There's a deeper assumption hiding in the idea that agents could enforce good practice for us: that we all agree on what good practice is. In my experience, we don't, and that's not a failing. I don't think my way is the only way, and I'm certainly not expecting the engineers building these tools to adopt the practices that happen to work best for my teams. If there were one objectively right way to build software, we'd have converged on it decades ago. We haven't, and not because we're stupid. Different contexts call for different practices, and sometimes even for different goals. "Ship it today" means something very different for packaged software, than for software as a service.
 
 Take a highly regulated business. Some of the practices it relies on are more likely to produce a worse result for the customer: [DORA's research](https://dora.dev/capabilities/streamlining-change-approval/) has long found that heavyweight external change approval hurts delivery performance, with no evidence that it makes changes any safer. But those practices produce a result the business can defend in front of a regulator, and staying in business means staying aligned with the regulator. Regulations aim to protect people, but they're written by people too, and they don't always line up with what's best for the customer in front of you. A team in that position isn't doing it wrong. It's optimising for something different.
 
-Hand the enforcing to the tools, and you're quietly adopting someone else's defaults, shaped for nobody's context in particular.
+Hand the enforcing of practiecs to the tools, and you're quietly adopting someone else's defaults, shaped for nobody's context in particular.
 
 Climbers know this instinctively. Every route is different rock: a crack that takes cams beautifully, a slab that takes nothing at all. Nobody can tell you in advance exactly which gear to place where. Someone has to look at the rock in front of them and decide.
 
