@@ -85,7 +85,9 @@ Notice who did most of that work. The agent did the digging; the pair decided wh
 
 **What gets riskier:** a change can reach your customers before any person has looked at it. Everything that could go wrong on the earlier pitches can now go wrong in production, at machine speed, in someone's name.
 
-**Placing protection:** more of the same, because the rock keeps changing. This is the pitch where the tools move fastest, and where yesterday's protection is most likely to have worked loose.
+**Placing protection:** checking your gear. By now most of the protection is in place, and the work is keeping it there. The pair has agents roll changes out gradually, to a handful of customers first, with automatic rollback when the numbers move the wrong way. Every change carries a trail back to whoever asked for it, because when an agent ships something, it ships it in someone's name. But the pair draws the line on what agents may ship on their own: small, flagged, reversible changes, yes; those enterprise billing rules, not without a person looking. And they redraw that line often, because this is the pitch where the tools move fastest, and where yesterday's protection is most likely to have worked loose.
+
+*Protection placed:* all of the above, kept in good repair.
 
 ## Ordered by risk, not by prerequisite
 
