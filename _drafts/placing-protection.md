@@ -39,7 +39,7 @@ One assumption runs through all of it: you're pairing. This is XP, after all, an
 
 ### First pitch: autocomplete and chat
 
-**What you can hand over:** suggestions the pair accepts line by line, and the questions you'd otherwise go and look up.
+**What you're handing over:** the typing, and the looking up. The agent suggests the next few lines or answers a question, and the pair decides what to keep.
 
 **What gets riskier:** compared with writing every line yourselves, not much, which is why it's the place to start. But the risk is already there in miniature. A suggestion that looks right is easy to accept without reading, and a confident answer in a chat is easy to believe without checking. Two people can nod along just as easily as one. Do that a few hundred times a day, and the habits you're forming are exactly the ones that will hurt most once agents are writing whole features.
 
@@ -52,7 +52,7 @@ One assumption runs through all of it: you're pairing. This is XP, after all, an
 
 ### Second pitch: an agent in the IDE
 
-**What you can hand over:** whole changes, as long as you read every one.
+**What you're handing over:** the writing. The agent proposes a complete change, often across several files, and the pair reads every line of it before it goes anywhere.
 
 **What gets riskier:** with autocomplete, you make every decision; the machine just types faster. Once an agent writes whole changes, it starts making decisions for you: how to structure the code, which edge cases matter, what "done" means. Those decisions arrive fluent and plausible, and [we're inclined to adopt an agent's lean as our own]({% post_url 2026-11-08-whose-decision-was-that-anyway %}). Reading every change only protects you if you understand the system well enough to spot a wrong decision, and you're comfortable saying so. That's exactly the protection you placed on the first pitch.
 
@@ -62,7 +62,7 @@ One assumption runs through all of it: you're pairing. This is XP, after all, an
 
 ### Third pitch: an agent that runs your tools
 
-**What you can hand over:** running tests, scripts and commands on its own, inside the guardrails you've just built.
+**What you're handing over:** the doing. The agent runs the tests, scripts and commands itself, inside the guardrails you've built, and the pair reviews what it did rather than every step of how.
 
 **What gets riskier:** the agent stops writing and starts acting. Once it can run a whole process end to end (write the code, commit it, push it), it also tends to go well beyond the scope of what you asked for. You wanted a bug fixed; you got the bug fixed, three files refactored and a dependency upgraded, all in one confident push. Each extra change is one more decision nobody asked for, and the bigger the change, the harder it is to see what's in it.
 
@@ -72,7 +72,7 @@ One assumption runs through all of it: you're pairing. This is XP, after all, an
 
 ### Fourth pitch: agents in the background
 
-**What you can hand over:** several pieces of work in parallel, while you get on with something else.
+**What you're handing over:** your attention. Several agents work on separate pieces in parallel while the pair gets on with something else, and you look at the results afterwards.
 
 **What gets riskier:** you're no longer watching. Problems surface after the fact, and some don't surface at all. Kent Beck has [pointed out](https://newsletter.kentbeck.com/p/features-and-options-revisited) that left to themselves, agents focus on features and quietly spend the optionality that keeps a system easy to change. With one agent in front of you, you can catch that. With several working in the background, the features pile up, and the options drain away where nobody is looking.
 
@@ -82,7 +82,7 @@ One assumption runs through all of it: you're pairing. This is XP, after all, an
 
 ### Fifth pitch: agents in the cloud
 
-**What you can hand over:** whole pieces of work, end to end, with less and less supervision.
+**What you're handing over:** the whole loop. Agents take a piece of work from request to production, in the cloud, with less and less supervision along the way.
 
 **What gets riskier:** a change can reach your customers before any person has looked at it. Everything that could go wrong on the earlier pitches can now go wrong in production, at machine speed, in someone's name.
 
