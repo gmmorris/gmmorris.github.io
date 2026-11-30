@@ -65,7 +65,7 @@ Notice who did most of that work. The agent did the digging; the pair decided wh
 
 **What gets riskier:** the agent stops writing and starts acting. Once it can run a whole process end to end (write the code, commit it, push it), it also tends to go well beyond the scope of what you asked for. You wanted a bug fixed; you got the bug fixed, three files refactored and a dependency upgraded, all in one confident push. Each extra change is one more decision nobody asked for, and the bigger the change, the harder it is to see what's in it.
 
-**Placing protection:** the path to production. Use the agent to automate the deploy that still needs a particular person, to codify environments as infrastructure, and to build seeded data with the shape of production. Add smoke tests that tell you a release is healthy without anyone clicking around. And make small changes the default: a path to production built for small, frequent changes makes a sprawling agent change stick out like a sore thumb.
+**Placing protection:** a path to production nobody has to babysit. The billing service still deploys the old way: a runbook, and the one person who knows which steps are safe to skip. So the pair has the agent turn the runbook into a pipeline, then codify the environment it deploys to, so anyone, or any agent, can spin up a full copy of the system, with seeded data in the shape of production. Smoke tests tell them a release is healthy without anyone clicking around. And they make small the default: one change, one commit, straight to trunk. Against a steady stream of small changes, an agent's "while I was in there, I also…" sticks out like a sore thumb.
 
 *Protection placed:* "Whatever I finish today can go live today" and "I can spin up the whole system in minutes".
 
