@@ -6,26 +6,22 @@ categories: [Agentic-Extreme-Programming]
 tags: [extreme programming, lean, DORA, Agentic Engineering]
 icon: seedling
 description: "Do your practices have to mature before you can adopt AI, or can adopting AI help them mature? Like a lead climber, you place protection as you go, with a partner holding the rope. Climbing solo is for Alex Honnold."
-# TODO: banner image
-# image-desc: ""
-# image: "/images/banners/"
-# image-desc-link: "/images/banners/"
+image-desc: "The Leader and the Second"
+image: "/images/banners/placing-protection.png"
 ---
-A lead climber doesn't start a route with the protection already in place. They tie into the rope, climb a few metres, and place a piece of gear in the rock: a cam in a crack, a nut wedged behind a flake. They clip the rope through it, and climb on. If they fall, they fall as far as that last piece, not all the way to the ground.
+A lead climber doesn't start a route with the protection already in place. They tie into the rope, climb a few metres, and place a piece of gear into a crack. That's their protection. They clip the rope through it, and climb on. If they fall, they fall as far as that last piece, not all the way to the ground.
 
 Every piece they place is what makes the next stretch worth attempting. And the further a climber goes above their last piece, the longer and harder any fall becomes.
 
-Nobody waits at the bottom of the cliff until every piece of protection is in place. That isn't how you get up a route. But nobody sensible climbs a hundred metres without placing any, either.
-
-And nobody climbs alone. Someone stands at the bottom holding the other end of the rope, watching every move, ready to catch the fall and, occasionally, to shout "are you sure about that piece?" (The exception is free soloing: no rope, no partner, no protection. Alex Honnold does it. Alex Honnold should not be the role model for your release process.)
+Nobody waits at the bottom of the cliff until every piece of protection is in place. That isn't how you get up a route. But nobody sensible climbs a hundred metres without placing any, either. Unless they're Alex Honnold, who really shouldn't be the role model for your release process.
 
 ## Not a speed limit
 
-After I published [Mind the Plumbing]({% post_url 2026-11-23-mind-the-plumbing %}), an acquaintance raised a question I'd touched on in that post, but clearly hadn't expanded on enough: do your practices have to mature before you can adopt AI, or can adopting AI help them mature?
+After I published [Mind the Plumbing]({% post_url 2026-11-23-mind-the-plumbing %}), an acquaintance raised a question. I'd touched on in this in post, but clearly hadn't expanded on enough: *do your practices have to mature before you can adopt AI, or can adopting AI help them mature?*
 
-My instinct is that it's the latter, and I did say as much: point AI at the foundations you're shortest on. In fact, some of the best uses of AI I've seen have been in bolting the route: using agents to drill in the very anchors that let the whole team climb higher. The conversation around AI has a habit of sorting every opinion into "for" or "against", and caution tends to get filed under "against". But the foundations were never meant to slow anyone down. They're what let you go faster without falling off.
+My instinct is that it's the latter, as I suggested at the time: point AI at the foundations you're shortest on. Some of the best uses of AI I've seen have been in bolting the route: using agents to drill in the very anchors that let the whole team climb higher. The conversation around AI has a habit of sorting every opinion into "for" or "against", and caution tends to get filed under "against". But setting the foundations isn't meant to slow anyone down. They're what let you go faster without falling off.
 
-So let me expand on that line. My answer is: climb, and place protection as you go.
+So my answer is simple: climb, and place protection as you go.
 
 ## Pitch by pitch
 
@@ -35,9 +31,9 @@ In the last post, I mapped the confidences a team needs against how much it hand
 
 It's easy to read that diagram as a set of gates: collect the right confidences, and only then are you allowed out to the next ring. That's on me. A map of what each level depends on says nothing about how you get there, and the answer is that you get there by using the ring you're on.
 
-Read those rings as pitches on a climb. Each pitch is a level of adoption you can work at safely, given the protection below you. And each one is also where you place the protection you'll need for the next.
+Read those rings as pitches on a climb. Each pitch is a level of adoption you can work at safely, given the protection below you. And each one is also where you place the protection you'll need for the next. You can choose to climb above your gear, however far as your risk apetite takes you.
 
-Two words of warning before the route description. It's *my* route: your rock is different from mine, and so is your gear. And the order isn't a rule. More on both below.
+Two words of warning before the route description. It's *my* route: your rock is different from mine, and so is your gear. The order isn't a rule, it's entirely context dependent.
 
 ### First pitch: autocomplete and chat
 
