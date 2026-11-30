@@ -39,9 +39,12 @@ Two words of warning before the route description. It's *my* route: your rock is
 
 **What you can hand over:** suggestions you accept line by line, and questions you'd otherwise ask a colleague.
 
-**The protection to place:** shared understanding. Ask an agent to explain the module nobody remembers writing, then check its explanation with the team; the conversation about where it got things wrong is often worth more than the explanation. Turn the decisions you discuss into Architecture Decision Records while they're fresh. Map where the boundaries in your system are, and where changes tend to ripple. And practise rejecting suggestions out loud: a team that's comfortable saying "no, that's wrong" to an autocomplete is building the habit it'll need when the agent is writing whole features.
+**The protection to place:**
 
-*Protection placed:* "We all know why it works this way", "I can say when something's wrong", and the beginnings of "I can hold a whole change in my head".
+* **Have an agent explain the code nobody remembers writing, then check its answer with the team.** The conversation about where it got things wrong is often worth more than the explanation, and it builds *"We all know why it works this way"*.
+* **Turn the decisions you discuss into Architecture Decision Records while they're fresh.** Let the agent draft them and the team own them. They become the written *why* that the same confidence depends on, and later, context for your agents too.
+* **Before you make a change, ask the agent where it thinks the change will ripple, then compare that with what actually happened.** The gaps show you where your boundaries are missing, and closing them is how you start to build *"I can hold a whole change in my head"*.
+* **Reject suggestions out loud.** A team that's comfortable saying "no, that's wrong" to an autocomplete is building *"I can say when something's wrong"*, the habit it'll need when agents start writing whole features.
 
 ### Second pitch: an agent in the IDE
 
