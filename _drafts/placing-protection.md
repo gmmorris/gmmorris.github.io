@@ -35,18 +35,20 @@ Read those rings as pitches on a climb. Each pitch is a level of adoption you ca
 
 Two words of warning before the route description. It's *my* route: your rock is different from mine, and so is your gear. The order isn't a rule, it's entirely context dependent.
 
+One assumption runs through all of it: you're pairing. This is XP, after all, and on this climb your pair is your belayer: the person watching every piece you place, and the first to say "I wouldn't trust your weight to that."
+
 ### First pitch: autocomplete and chat
 
-**What you can hand over:** suggestions you accept line by line, and questions you'd otherwise ask a colleague.
+**What you can hand over:** suggestions the pair accepts line by line, and the questions you'd otherwise go and look up.
 
-**What gets riskier:** compared with writing every line yourself, not much, which is why it's the place to start. But the risk is already there in miniature. A suggestion that looks right is easy to accept without reading, and a confident answer in a chat is easy to believe without checking. Do that a few hundred times a day, and the habits you're forming are exactly the ones that will hurt most once agents are writing whole features.
+**What gets riskier:** compared with writing every line yourselves, not much, which is why it's the place to start. But the risk is already there in miniature. A suggestion that looks right is easy to accept without reading, and a confident answer in a chat is easy to believe without checking. Two people can nod along just as easily as one. Do that a few hundred times a day, and the habits you're forming are exactly the ones that will hurt most once agents are writing whole features.
 
 **The protection to place:**
 
-* **Have an agent explain the code nobody remembers writing, then check its answer with the team.** The conversation about where it got things wrong is often worth more than the explanation, and it builds *"We all know why it works this way"*.
-* **Turn the decisions you discuss into Architecture Decision Records while they're fresh.** Let the agent draft them and the team own them. They become the written *why* that the same confidence depends on, and later, context for your agents too.
-* **Before you make a change, ask the agent where it thinks the change will ripple, then compare that with what actually happened.** The gaps show you where your boundaries are missing, and closing them is how you start to build *"I can hold a whole change in my head"*.
-* **Reject suggestions out loud.** A team that's comfortable saying "no, that's wrong" to an autocomplete is building *"I can say when something's wrong"*, the habit it'll need when agents start writing whole features.
+* **Have an agent explain the code nobody remembers writing, then challenge its answer as a pair.** Where you disagree with it, or with each other, take it to the team. Those conversations are often worth more than the explanation, and they build *"We all know why it works this way"*.
+* **When the pair makes a decision, have the agent draft an Architecture Decision Record on the spot.** The pair reviews it, the team owns it. It becomes the written *why* that the same confidence depends on, and later, context for your agents too.
+* **Before a change, predict as a pair where it will ripple, then ask the agent, then compare both with what actually happened.** The gaps show you where your boundaries are missing, and closing them is how you start to build *"I can hold a whole change in my head"*.
+* **Make rejecting suggestions the navigator's job.** The navigator's "no, that's wrong" to an autocomplete builds *"I can say when something's wrong"*, and as pairs rotate, the habit spreads across the team, ready for when agents start writing whole features.
 
 ### Second pitch: an agent in the IDE
 
