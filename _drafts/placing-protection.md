@@ -39,6 +39,8 @@ Two words of warning before the route description. It's *my* route: your rock is
 
 **What you can hand over:** suggestions you accept line by line, and questions you'd otherwise ask a colleague.
 
+**What gets riskier:** compared with writing every line yourself, not much, which is why it's the place to start. But the risk is already there in miniature. A suggestion that looks right is easy to accept without reading, and a confident answer in a chat is easy to believe without checking. Do that a few hundred times a day, and the habits you're forming are exactly the ones that will hurt most once agents are writing whole features.
+
 **The protection to place:**
 
 * **Have an agent explain the code nobody remembers writing, then check its answer with the team.** The conversation about where it got things wrong is often worth more than the explanation, and it builds *"We all know why it works this way"*.
