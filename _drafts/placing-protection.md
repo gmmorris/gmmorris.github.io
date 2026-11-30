@@ -43,7 +43,7 @@ One assumption runs through all of it: you're pairing. This is XP, after all, an
 
 **What gets riskier:** compared with writing every line yourselves, not much, which is why it's the place to start. But the risk is already there in miniature. A suggestion that looks right is easy to accept without reading, and a confident answer in a chat is easy to believe without checking. Two people can nod along just as easily as one. And every question you ask an agent is one you didn't ask the room. Asking the room is how knowledge spreads through a team, and how you discover that someone you didn't expect has the context you were missing. I've [written before]({% post_url 2022-02-20-remote-isnt-distributed %}) about how much that osmotic communication is worth, and it quietly disappears when the agent answers first. Do that a few hundred times a day, and the habits you're forming are exactly the ones that will hurt most once agents are writing whole features.
 
-**The protection to place:** shared understanding. Have an agent explain the module nobody remembers writing, then challenge its answer as a pair and share it with the room; someone you didn't expect will often know better, and that conversation is worth more than the explanation. When the pair makes a decision, have the agent draft an Architecture Decision Record while it's fresh, for the team to own. Before a change, predict as a pair where it will ripple, then compare that with what actually happened; the gaps show you where your boundaries are missing. And make rejecting suggestions the navigator's job: a team that's comfortable saying "no, that's wrong" to an autocomplete is building the habit it'll need when agents are writing whole features.
+**Placing protection:** shared understanding. Have an agent explain the module nobody remembers writing, then challenge its answer as a pair and share it with the room; someone you didn't expect will often know better, and that conversation is worth more than the explanation. When the pair makes a decision, have the agent draft an Architecture Decision Record while it's fresh, for the team to own. Before a change, predict as a pair where it will ripple, then compare that with what actually happened; the gaps show you where your boundaries are missing. And make rejecting suggestions the navigator's job: a team that's comfortable saying "no, that's wrong" to an autocomplete is building the habit it'll need when agents are writing whole features.
 
 *Protection placed:* "We all know why it works this way", "I can say when something's wrong", and the beginnings of "I can hold a whole change in my head".
 
@@ -53,7 +53,7 @@ One assumption runs through all of it: you're pairing. This is XP, after all, an
 
 **What gets riskier:** with autocomplete, you make every decision; the machine just types faster. Once an agent writes whole changes, it starts making decisions for you: how to structure the code, which edge cases matter, what "done" means. Those decisions arrive fluent and plausible, and [we're inclined to adopt an agent's lean as our own]({% post_url 2026-11-08-whose-decision-was-that-anyway %}). Reading every change only protects you if you understand the system well enough to spot a wrong decision, and you're comfortable saying so. That's exactly the protection you placed on the first pitch.
 
-**The protection to place:** a test suite you trust. Point the agent at the legacy code everyone avoids and have it write characterisation tests, with mutation testing to prove they actually catch something. Keep the agent that writes the tests separate from the one that writes the code. And before you give it any more reach, set up the environment it works in: least privilege, no production credentials, the access you'd give a new joiner on their first day.
+**Placing protection:** a test suite you trust. Point the agent at the legacy code everyone avoids and have it write characterisation tests, with mutation testing to prove they actually catch something. Keep the agent that writes the tests separate from the one that writes the code. And before you give it any more reach, set up the environment it works in: least privilege, no production credentials, the access you'd give a new joiner on their first day.
 
 *Protection placed:* "I can change this without fear" and "Nothing I do reaches production by accident".
 
@@ -63,7 +63,7 @@ One assumption runs through all of it: you're pairing. This is XP, after all, an
 
 **What gets riskier:** the agent stops writing and starts acting. Once it can run a whole process end to end (write the code, commit it, push it), it also tends to go well beyond the scope of what you asked for. You wanted a bug fixed; you got the bug fixed, three files refactored and a dependency upgraded, all in one confident push. Each extra change is one more decision nobody asked for, and the bigger the change, the harder it is to see what's in it.
 
-**The protection to place:** the path to production. Use the agent to automate the deploy that still needs a particular person, to codify environments as infrastructure, and to build seeded data with the shape of production. Add smoke tests that tell you a release is healthy without anyone clicking around. And make small changes the default: a path to production built for small, frequent changes makes a sprawling agent change stick out like a sore thumb.
+**Placing protection:** the path to production. Use the agent to automate the deploy that still needs a particular person, to codify environments as infrastructure, and to build seeded data with the shape of production. Add smoke tests that tell you a release is healthy without anyone clicking around. And make small changes the default: a path to production built for small, frequent changes makes a sprawling agent change stick out like a sore thumb.
 
 *Protection placed:* "Whatever I finish today can go live today" and "I can spin up the whole system in minutes".
 
@@ -73,7 +73,7 @@ One assumption runs through all of it: you're pairing. This is XP, after all, an
 
 **What gets riskier:** you're no longer watching. Problems surface after the fact, and some don't surface at all. Kent Beck has [pointed out](https://newsletter.kentbeck.com/p/features-and-options-revisited) that left to themselves, agents focus on features and quietly spend the optionality that keeps a system easy to change. With one agent in front of you, you can catch that. With several working in the background, the features pile up, and the options drain away where nobody is looking.
 
-**The protection to place:** recovery and learning. Build feature flags, observability and rollbacks that are boring. Use agents to build throwaway prototypes whose only job is to start a conversation with a customer. Make tidying part of the work, owned by people, so the agents' features don't spend all your options. And start reviewing your agent workflows in retrospectives, because this is the pitch where everyone's habits begin to drift apart.
+**Placing protection:** recovery and learning. Build feature flags, observability and rollbacks that are boring. Use agents to build throwaway prototypes whose only job is to start a conversation with a customer. Make tidying part of the work, owned by people, so the agents' features don't spend all your options. And start reviewing your agent workflows in retrospectives, because this is the pitch where everyone's habits begin to drift apart.
 
 *Protection placed:* "If I'm wrong, I can undo it in minutes", "If we're off track, we'll find out fast", and "We'll be better next week than we were last week".
 
@@ -83,7 +83,7 @@ One assumption runs through all of it: you're pairing. This is XP, after all, an
 
 **What gets riskier:** a change can reach your customers before any person has looked at it. Everything that could go wrong on the earlier pitches can now go wrong in production, at machine speed, in someone's name.
 
-**The protection to place:** more of the same, because the rock keeps changing. This is the pitch where the tools move fastest, and where yesterday's protection is most likely to have worked loose.
+**Placing protection:** more of the same, because the rock keeps changing. This is the pitch where the tools move fastest, and where yesterday's protection is most likely to have worked loose.
 
 ## Ordered by risk, not by prerequisite
 
