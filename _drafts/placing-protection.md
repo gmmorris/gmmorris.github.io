@@ -85,7 +85,7 @@ Notice who did most of that work. The agent did the digging; the pair decided wh
 
 **What gets riskier:** a change can reach your customers before any person has looked at it. Everything that could go wrong on the earlier pitches can now go wrong in production, at machine speed, in someone's name.
 
-**Placing protection:** checking your gear. By now most of the protection is in place, and the work is keeping it there. The pair has agents roll changes out gradually, to a handful of customers first, with automatic rollback when the numbers move the wrong way. Every change carries a trail back to whoever asked for it, because when an agent ships something, it ships it in someone's name. But the pair draws the line on what agents may ship on their own: small, flagged, reversible changes, yes; those enterprise billing rules, not without a person looking. And they redraw that line often, because this is the pitch where the tools move fastest, and where yesterday's protection is most likely to have worked loose.
+**Placing protection:** knowing what's going out, and how. Teams will draw this line in very different places. One will happily let agents ship changes to its billing engine; another will keep them to button colours and copy. Both can be right. What matters is that the line is drawn on purpose, and that everyone can see it. The pair maps the system by how much damage a change could do, and agents earn autonomy area by area, starting where mistakes are cheap. Anything touching the risky areas still comes to a person, automatically, whether or not the agent thinks to ask. And nothing goes out quietly: every agent change arrives with a plain account of what changed, why, and who asked for it, rolls out to a handful of customers first, and rolls itself back when the numbers move the wrong way.
 
 *Protection placed:* all of the above, kept in good repair.
 
@@ -117,22 +117,6 @@ None of this works on its own.
 
 **Agents don't police themselves.** It's tempting to think you could encode your practices in skills and instructions and let the agents keep everyone honest. From what I'm seeing in practice, and hearing from colleagues in the AI security space, those instructions are surprisingly weak against what a model gravitates towards from its training. *Instructions nudge, but training pulls.*
 
-[TODO: Consider merging everything below this line into one closing paragraph. Not every articles needs to end with "Where I've got to"]
-
-**And there's no single right way to enforce.** There's a deeper assumption hiding in the idea that agents could enforce good practice for us: that we all agree on what good practice is. In my experience, we don't, and that's not a failing. I don't think my way is the only way, and I'm certainly not expecting the engineers building these tools to adopt the practices that happen to work best for my teams. If there were one objectively right way to build software, we'd have converged on it decades ago. We haven't, and not because we're stupid. Different contexts call for different practices, and sometimes even for different goals. "Ship it today" means something very different for packaged software, than for software as a service.
-
-Take a highly regulated business. Some of the practices it relies on are more likely to produce a worse result for the customer: [DORA's research](https://dora.dev/capabilities/streamlining-change-approval/) has long found that heavyweight external change approval hurts delivery performance, with no evidence that it makes changes any safer. But those practices produce a result the business can defend in front of a regulator, and staying in business means staying aligned with the regulator. Regulations aim to protect people, but they're written by people too, and they don't always line up with what's best for the customer in front of you. A team in that position isn't doing it wrong. It's optimising for something different.
-
-Hand the enforcing of practiecs to the tools, and you're quietly adopting someone else's defaults, shaped for nobody's context in particular.
-
-Climbers know this instinctively. Every route is different rock: a crack that takes cams beautifully, a slab that takes nothing at all. Nobody can tell you in advance exactly which gear to place where. Someone has to look at the rock in front of them and decide.
-
-## Where I've got to
-
-So yes, I think adopting AI can help your practices mature, and I'd go further: it's one of the best tools you have for doing it. You don't have to wait at the bottom of the cliff.
-
-But it isn't either/or. Agents can help you place the protection, and they can help keep it in place. What they can't do is decide where it goes. That takes a team that has thought about the practices it uses, and why, in its own context, and invests in that understanding, whether it's taught or the team teaches itself.
-
-In the end, every piece of protection on the route was placed by someone's judgement. Which is exactly where I want to go next.
+**And there's no single right way to enforce.** If there were one objectively right way to build software, we'd have converged on it decades ago. We haven't, and not because we're stupid: different contexts call for different practices, and sometimes even for different goals. "Ship it today" means something very different for packaged software than for SaaS, and a regulated business may keep a heavyweight change-approval process that [DORA's research](https://dora.dev/capabilities/streamlining-change-approval/) says hurts delivery, because it produces a result the business can defend in front of a regulator. That team isn't doing it wrong; it's optimising for something different. Hand the enforcing to the tools, and you quietly adopt someone else's defaults, shaped for nobody's context in particular. So yes, adopting AI can help your practices mature, and it's one of the best tools you have for doing it. Agents can help you place the protection, and help keep it there. But every route is different rock, and someone has to look at the rock in front of them and decide where each piece goes. That's judgement, and it's exactly where I want to go next.
 
 Climb on.
