@@ -22,6 +22,8 @@
           .  <a href='{{ site.baseurl }}/categories#{{ tag }}'>{{ tag | replace: "-", " " }}</a>
           {% endfor %}
         </div>
+        <span class="c-reading-time__sep" aria-hidden="true">·</span>
+        {% include reading-time.html content=post.content %}
       </div>
 
       <h2 class='c-post-card__title'>
