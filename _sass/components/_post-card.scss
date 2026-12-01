@@ -26,6 +26,10 @@
   &__image {
     display: block;
     position: relative;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: center top;
     border-radius: $global-border-radius;
     transition: all $global-transition ease;
 

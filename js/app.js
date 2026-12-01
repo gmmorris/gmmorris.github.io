@@ -6,16 +6,9 @@ $(document).ready(function() {
   // Responsive layout
   // =====================
 
-  // Init Masonry
-  var $masonry_grid = $('.js-grid').masonry({
-    itemSelector: '.js-grid__col',
-    percentPosition: true
-  });
-
-  // Layout Masonry after each image loads
-  $masonry_grid.imagesLoaded().progress(function() {
-    $masonry_grid.masonry('layout');
-  });
+  // Post cards are laid out in plain left-to-right rows (CSS flexbox),
+  // with images cropped to a consistent shape, so the reading order
+  // always matches the publishing order. (Masonry used to reorder them.)
 
   // =====================
   // Responsive videos
@@ -131,11 +124,7 @@ $(document).ready(function() {
     }).done(function(data) {
       var posts = $('.js-post-card-wrap', data);
 
-      $('.js-grid').append(posts).masonry('appended', posts);
-
-      $masonry_grid.imagesLoaded().progress(function() {
-        $masonry_grid.masonry('layout');
-      });
+      $('.js-grid').append(posts);
 
       setTimeout(function() {
         $('.js-fadein').addClass('is-inview');
