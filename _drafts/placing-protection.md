@@ -79,11 +79,11 @@ Notice who did most of that work. The agent did the digging and the checking; th
 
 ## Practise the hard moves close to the ground
 
-Each pitch is a little more exposed than the last, but that doesn't make it a sequence you have to follow.
+Each pitch is a little more exposed than the last, but that doesn't make it a mandatory sequence you have to follow. Climbers will often rehearse a route's hardest moves close to the ground, where it's safe. Do the same. The ability to undo a change in minutes, or knowing nothing can reache production by accident, matter however you release software, whoever or whatever wrote it. If that's where your team is weakest, start there. Place the protection your context needs most, not the one the route above suggests next.
 
-Climbers rehearse a route's hardest moves close to the ground, where a fall costs nothing. Do the same. Undoing a change in minutes, or knowing nothing reaches production by accident, matters every time you release software, whoever or whatever wrote it. If that's where your team is weakest, start there. Place the protection your context needs most, not the one the route suggests next.
+An autonomous agent isn't so different from an autonomous engineer. The protection that lets you trust one is largely the protection that lets you trust the other.
 
-In fact, an autonomous agent isn't so different from an autonomous engineer. The protection that lets you trust one is largely the protection that lets you trust the other. There's one important difference, and it's captured in a line [attributed to a 1979 IBM training slide](https://simonwillison.net/2025/Feb/3/a-computer-can-never-be-held-accountable/): *"A computer can never be held accountable, therefore a computer must never make a management decision."* You can't hold an agent accountable. When an agent makes a decision in the cloud, it makes it in someone's name, and if you're the most senior person in the room, that someone is you. In recent years, I've often been the most senior person in the room, and that's the lens I look at all of this through.
+There's one important difference, though; the reason I believe it's imperrative that you inest in these protections. It's captured in a line [from a 1979 IBM training slide](https://simonwillison.net/2025/Feb/3/a-computer-can-never-be-held-accountable/): *"A computer can never be held accountable, therefore a computer must never make a management decision."* You can't hold an agent accountable. When an agent makes a decision in the cloud, it makes it in someone else's name, and if you're the most senior person in the room, that someone is you. In recent years, I've often been the most senior person in the room, and that's the lens I look at all of this through.
 
 ## Don't climb too far above your gear
 
