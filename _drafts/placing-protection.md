@@ -87,7 +87,7 @@ There's one important difference, though, and it's the reason I believe it's imp
 
 ## Don't climb too far above your gear
 
-The order matters less than the rule underneath it. **Never climb too far above your last piece of protection.**
+Wherever you start, one rule holds. **Never climb too far above your last piece of protection.**
 
 A team that hands background agents its delivery before it can roll back in minutes is a long way above its last piece. So is a team running agents with production credentials because setting up proper access felt like a chore. They may get away with it for a while. Climbers often do, right up until they don't. But when they fall, they fall a long way, and the fall takes things with it.
 
