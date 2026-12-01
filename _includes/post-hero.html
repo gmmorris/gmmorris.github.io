@@ -26,6 +26,8 @@
           <time datetime="{{ page.date | date: '%d %b %Y' }}"
             >{{ page.date | date: '%d %b %Y' }}</time
           >
+          <span class="c-reading-time__sep" aria-hidden="true">·</span>
+          {% include reading-time.html content=page.content %}
         </div>
       </div>
     </div>

@@ -1,0 +1,17 @@
+/*------------------------------------*\
+  Components > Reading time
+\*------------------------------------*/
+
+.c-reading-time {
+  white-space: nowrap;
+  color: $color-gray;
+
+  .far {
+    margin-right: .2em;
+  }
+
+  &__sep {
+    margin: 0 .4em;
+    color: $color-gray;
+  }
+}

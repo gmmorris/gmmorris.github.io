@@ -1,0 +1,8 @@
+{%- comment -%}
+  Estimated reading time. Pass the rendered or raw content: {% include reading-time.html content=page.content %}
+  Assumes ~220 words per minute, rounded up, minimum 1.
+{%- endcomment -%}
+{%- assign rt_words = include.content | strip_html | number_of_words -%}
+{%- assign rt_minutes = rt_words | plus: 219 | divided_by: 220 -%}
+{%- if rt_minutes < 1 -%}{%- assign rt_minutes = 1 -%}{%- endif -%}
+<span class="c-reading-time" title="About {{ rt_words }} words"><i class="far fa-clock" aria-hidden="true"></i> {{ rt_minutes }} min read</span>
