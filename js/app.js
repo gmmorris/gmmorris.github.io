@@ -9,7 +9,9 @@ $(document).ready(function() {
   // Init Masonry
   var $masonry_grid = $('.js-grid').masonry({
     itemSelector: '.js-grid__col',
-    percentPosition: true
+    percentPosition: true,
+    // Keep cards in left-to-right order, so newer posts never drop below older ones
+    horizontalOrder: true
   });
 
   // Layout Masonry after each image loads
