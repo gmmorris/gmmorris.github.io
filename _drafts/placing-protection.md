@@ -41,6 +41,8 @@ The route below is *a* route, based on the route I've taken with my teams, or se
 
 **Placing protection:** use AI to build a shared understanding. Picture a pair working on a piece of legacy billing code that neither of them has touched before. They ask the agent to walk them through it. Part of the answer sounds a bit off, and they're not sure why, so they ask the room. Someone turns round: "Oh, cancelled customers still pay. In billing, 'cancelled' means their subscription won't renew, not that they've left already." No agent was going to tell them that, but an agent can help them make sure nobody has to ask again. The pair has it draft an Architecture Decision Record on the spot, and add "cancelled" to the team's glossary of domain terms. That glossary is the kind of artefact teams have always started and never kept up: keeping it true to the code was simply too much manual effort. Now an agent can do it as part of CI, flagging new code that uses a term the glossary doesn't know, or uses a known one to mean something else.
 
+Instead of carrying the answer in their heads, the pair used the agent to build it into the system, where it keeps working for the whole team.
+
 *Protection placed:* "We all know why it works this way".
 
 ### Second pitch: an agent in the IDE
@@ -49,7 +51,7 @@ The route below is *a* route, based on the route I've taken with my teams, or se
 
 **Placing protection:** a safety net, and a map. The billing code is barely tested, so before anyone changes it, the pair has an agent write characterisation tests that pin down what it does today, with mutation testing to prove those tests catch something. Then, once and on purpose, they point an agent at the whole system and have it map what depends on what. As with the glossary, the value is in keeping the map true: an agent in CI checks every change against it and flags code that reaches across a boundary it shouldn't. Each flag is a question for the team: is the boundary wrong, or is the code? (Those two meanings of "cancelled" are a good place to start.) While they're at it, they have an agent audit who, and what, can reach production. It finds the standing access everyone forgot about; the pair decides what to take away.
 
-Notice who did most of that work. The agent did the digging and the checking; the pair decided what mattered.
+Notice who did most of that work. The agent did the digging and the checking; the pair decided what mattered. Instead of relying on everyone to remember what's fragile and what's connected, they've built that knowledge into the system, as tests and a map that check every change.
 
 *Protection placed:* "I can change this without fear", "I can hold a whole change in my head" and "Nothing I do reaches production by accident".
 
@@ -59,6 +61,8 @@ Notice who did most of that work. The agent did the digging and the checking; th
 
 **Placing protection:** a path to production nobody has to babysit. The billing service still deploys from a runbook, and the one person who knows which steps are safe to skip. The pair has an agent turn it into a pipeline, containerise the whole system with everything it needs to run (its own database, its own queues, no shared staging server everyone tiptoes around), and generate seeded data in the shape of production. (I've had agents build pipelines like this in minutes; it used to take me days.) Agents are also good at something people find surprisingly hard: slicing work small. Before anything gets built, the pair has an agent break the story into steps that can each go live on their own, then argues about whether the slices make sense. Small changes are easy to review, whoever wrote them. And the pair decides what the pipeline must guarantee, because a pipeline nobody understands is just a faster runbook nobody understands.
 
+Instead of relying on the one person who knows the runbook, the pair used the agent to build that knowledge into the pipeline, where it runs every time, for everyone.
+
 *Protection placed:* "Whatever I finish today can go live today" and "I can spin up the whole system in minutes".
 
 ### Fourth pitch: agents in the background
@@ -67,6 +71,8 @@ Notice who did most of that work. The agent did the digging and the checking; th
 
 **Placing protection:** a way back, and a way to learn. Agents are good at the instrumentation most teams never quite get right. They wrap new work in feature flags, add observability tied to how the business actually behaves, and rehearse rollback in a sandbox until it's boring. They're also good at noticing where a system is getting harder to change: have one go through the change history for the files that change most and break most, and bring the pair a shortlist. The pair decides what to tidy, and when. And some of the spare capacity goes into learning. Agents build three throwaway versions of the new invoicing screen, and the pair takes them to a customer that afternoon.
 
+Instead of watching every change, the pair used the agent to build a way back and a way to learn into the system, so they can let the agents run and still sleep at night.
+
 *Protection placed:* "If I'm wrong, I can undo it in minutes" and "If we're off track, we'll find out fast".
 
 ### Fifth pitch: agents in the cloud
@@ -74,6 +80,8 @@ Notice who did most of that work. The agent did the digging and the checking; th
 **Handing over:** the whole loop. Agents take work from request to production with less and less supervision, so a change can reach your customers before any person has looked at it, in someone's name.
 
 **Placing protection:** knowing what's going out, and how. Teams will draw this line in very different places: one lets agents ship changes to its billing engine, another keeps them to button colours and copy. Both can be right, as long as the line is drawn on purpose. Agents can help draw it with evidence rather than gut feel: have one read your incident history and failed changes, and draft a map of where changes tend to hurt. They can build the machinery, too: rules that send anything touching the risky areas to a person, whoever wrote it; rollouts that start with a handful of customers and roll themselves back when the numbers move the wrong way; and a plain note with every release saying what changed, why, and who asked for it. The team decides where the line sits, and moves it as the evidence builds.
+
+Instead of deciding release by release whether to trust the agents, the team used them to build the rules and the evidence into the system, so the line is drawn once, and everyone can see it.
 
 *Protection placed:* all of the above, kept in good repair.
 
