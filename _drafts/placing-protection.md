@@ -64,7 +64,7 @@ Notice who did most of that work, and what the agent still isn't doing. It wrote
 ### Third pitch: an agent that runs your tools
 
 {% capture risk_third %}
-Now you're handing over the doing. The agent runs the tests, scripts and commands itself, end to end: write, commit, push. And given the run of the place, agents wander. You asked for a bug fix; you got the fix, three refactored files and a dependency upgrade, in one confident push. The bigger the change, the harder it is to see what's in it.
+Now you're handing over the doing. The agent stops suggesting and starts acting: it runs the scripts, the commands and the tools connected to your systems, and every one of them can change something, in your name. It also reads as it acts, and logs, tickets and error messages can steer it somewhere you never intended. And given the run of the place, agents wander: you asked for a bug fix, and got the fix, three refactored files and a dependency upgrade, in one confident push.
 {% endcapture %}
 {% include highlight.html label="What you're handing over" content=risk_third %}
 
