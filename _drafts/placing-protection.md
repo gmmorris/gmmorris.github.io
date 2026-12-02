@@ -17,29 +17,29 @@ Nobody waits at the bottom of the cliff until every piece of protection is in pl
 
 ## Not a speed limit
 
-After I published [Mind the Plumbing]({% post_url 2026-11-23-mind-the-plumbing %}), an acquaintance raised a question. I'd touched on in this in post, but clearly hadn't expanded on enough: *do your practices have to mature before you can adopt AI, or can adopting AI help them mature?*
+After I published [Mind the Plumbing]({% post_url 2026-11-23-mind-the-plumbing %}), an acquaintance raised a question: *do your practices have to mature before you can adopt AI, or can adopting AI help them mature?*
 
-My instinct is that it's the latter, as I suggested at the time: point AI at the foundations you're shortest on. Some of the best uses of AI I've seen have been in bolting the route: using agents to drill in the very anchors that let the whole team climb higher. The conversation around AI has a habit of sorting every opinion into "for" or "against", and caution tends to get filed under "against". But setting the foundations isn't meant to slow anyone down. They're what let you go faster without falling off.
+My instinct is that it's the latter, as I suggested at the time: point AI at the foundations you're shortest on. Some of the best uses of coding agents I've seen have been in *bolting the climbing route*: using agents to build the foundations a team is missing. The conversation around AI has a habit of sorting every opinion into "for" or "against", and caution tends to get filed under "against". But diverting your spend from shipping new feature to setting the foundations isn't meant to slow anyone down. These foundations are what lets you go faster without falling off.
 
 So my answer is simple: climb, and place protection as you go.
 
 ## Pitch by pitch
 
-In the last post, I mapped the confidences a team needs against how much it hands to agents, from autocomplete at the centre to autonomous agents in the cloud at the edge.
+In the last post, I mapped the *confidences* a team needs against how much it hands to agents, from autocomplete at the centre to autonomous agents in the cloud at the edge.
 
 ![The confidences placed on five rings of agentic engineering, from autocomplete at the centre to agents in the cloud at the edge, each on the ring where agents start to depend on it](/images/2026/11/mind-the-plumbing-agentic.svg)
 
-It's easy to read that diagram as a set of gates: collect the right confidences, and only then are you allowed out to the next ring. That's on me. A map of what each level depends on says nothing about how you get there, and the answer is that you get there by using the ring you're on.
+It's easy to read that diagram as a set of gates: collect the right confidences, and only then are you allowed out to the next ring. That's on me. A map of what each level depends on says nothing about how you get there, and the answer is that you get there by using the ring you're already on.
 
-Read those rings as pitches on a climb. Each pitch is a level of adoption you can work at safely, given the protection below you. And each one is also where you place the protection you'll need for the next. You can choose to climb above your gear, however far as your risk apetite takes you.
+If you read those rings as pitches on a climb. Each pitch is a level of adoption you can work at safely, given the protection below you. Each one is where you place the protection you'll need to climb the next. You can choose to climb above your gear, however far your risk apetite takes you.
 
-Two words of warning before the route description. It's *my* route: your rock is different from mine, and so is your gear. The order isn't a rule, it's entirely context dependent.
+The route below is *a* route, based on the route I've taken with my teams, or seen colleagues take: your rock is different from mine, and so is your gear, so you should pick your own route.
 
 ### First pitch: autocomplete and chat
 
-**Handing over:** the typing, and some of the asking. The risk is small, but real: a plausible suggestion gets accepted without being read, a confident answer gets believed without being checked, and every question you ask the agent is one you didn't ask the room, which is [how knowledge spreads through a team]({% post_url 2022-02-20-remote-isnt-distributed %}). Reach for the agent by default a hundred times a day, and that shortcut becomes the team's habit.
+**Handing over:** the typing, and some of the asking. The risk is small, but real: a plausible suggestion gets accepted without being read, a confident answer gets believed without being checked, and every question you ask the agent is one you didn't ask the room, which chips away at [how knowledge spreads through a team]({% post_url 2022-02-20-remote-isnt-distributed %}). Reach for the agent by default a hundred times a day, and quickly what began as a shortcut becomes the team's habit.
 
-**Placing protection:** shared understanding. Picture a pair working on a piece of legacy billing code that neither of them has touched before. They ask the agent to walk them through it. Part of the answer sounds a bit off, and they're not sure why, so they ask the room. Someone turns round: "Oh, cancelled customers still pay. In billing, 'cancelled' means they're leaving, not that they've left." No agent was going to tell them that, but an agent can make sure nobody has to ask again. The pair has it draft an Architecture Decision Record on the spot, and add "cancelled" to the team's glossary of domain terms. That glossary is the kind of artefact teams have always started and never kept up: keeping it true to the code was simply too much manual effort. Now an agent can do it as part of CI, flagging new code that uses a term the glossary doesn't know, or uses a known one to mean something else. The flags pile up on a list, and once a week the team spends twenty minutes on it. Is this a new term we need? A second name for something we already have? Or are two parts of the system using "cancelled" to mean different things? That last one is a boundary waiting to be drawn, and that's a conversation only the team can have.
+**Placing protection:** use AI to build a shared understanding. Picture a pair working on a piece of legacy billing code that neither of them has touched before. They ask the agent to walk them through it. Part of the answer sounds a bit off, and they're not sure why, so they ask the room. Someone turns round: "Oh, cancelled customers still pay. In billing, 'cancelled' means their subscription won't renew, not that they've left already." No agent was going to tell them that, but an agent can help them make sure nobody has to ask again. The pair has it draft an Architecture Decision Record on the spot, and add "cancelled" to the team's glossary of domain terms. That glossary is the kind of artefact teams have always started and never kept up: keeping it true to the code was simply too much manual effort. Now an agent can do it as part of CI, flagging new code that uses a term the glossary doesn't know, or uses a known one to mean something else.
 
 *Protection placed:* "We all know why it works this way".
 
