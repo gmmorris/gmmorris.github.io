@@ -89,7 +89,7 @@ Here, you're handing over your attention. Several agents work in parallel while 
 {% endcapture %}
 {% include highlight.html label="What you're handing over" content=risk_fourth %}
 
-Once nobody is watching, the protection that matters most is the kind that still works after the fact.
+This is another big pitch, and an inflection point. Until now, you've been working with an agent; from here, you're managing several, and you're no longer watching what they do. So the protection that matters most is the kind that still works after the fact.
 
 Start with the slices. Agents are good at something people find surprisingly hard: slicing work small. Before anything gets built, the pair has an agent break the story into steps that can each go live on their own, then argues about whether the slices make sense. Each slice becomes a piece one background agent can take, and small changes are easy to review, whoever wrote them.
 
