@@ -76,7 +76,7 @@ Now you're handing over the doing. The agent stops suggesting and starts acting:
 {% endcapture %}
 {% include highlight.html label="What you're handing over" content=risk_third %}
 
-That fingerprint is what makes this pitch safe. With production out of reach, the pair can let the agent loose on the laptop: starting Docker, installing what's missing, running migrations, trying again and again to bring the whole billing system up in a dev container. They watch every command as it scrolls past. Most of it is the agent hitting the same walls everyone hits setting up billing, except this time each fix gets written down: "oh, it needs the old queue running first" goes straight into the container setup. By the end, anyone can bring up a full copy of billing in minutes, with its own database, its own queues, and seeded data in the shape of production. The pair decides what that copy has to faithfully reproduce, because a copy that lies is worse than none.
+That fingerprint is what makes this pitch safe. With production out of reach, the pair can let the agent loose on the laptop: starting Docker, installing what's missing, running migrations, trying again and again to bring the whole billing system up in a dev container. They watch every command as it scrolls past. Most of it is the agent hitting the same walls everyone hits setting up billing, except this time each fix gets written down: "oh, it needs the old queue running first" goes straight into the container setup. By the end, anyone can bring up a full copy of billing in minutes, with its own database, its own queues, and seeded data in the shape of production.
 
 Instead of everyone fighting the same setup, the pair watched the agent fight it once, and built what it learned into the system.
 
