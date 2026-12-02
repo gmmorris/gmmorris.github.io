@@ -89,7 +89,15 @@ Here, you're handing over your attention. Several agents work in parallel while 
 {% endcapture %}
 {% include highlight.html label="What you're handing over" content=risk_fourth %}
 
-A way back, and a way to learn. Agents are good at the instrumentation most teams never quite get right. They wrap new work in feature flags, add observability tied to how the business actually behaves, and rehearse rollback in a sandbox until it's boring. They're also good at noticing where a system is getting harder to change: have one go through the change history for the files that change most and break most, and bring the pair a shortlist. The pair decides what to tidy, and when. Agents are also good at something people find surprisingly hard: slicing work small. Before anything gets built, the pair has an agent break the story into steps that can each go live on their own, then argues about whether the slices make sense. Each slice becomes a piece one background agent can take, and small changes are easy to review, whoever wrote them. And some of the spare capacity goes into learning. Agents build three throwaway versions of the new invoicing screen, and the pair takes them to a customer that afternoon.
+Once nobody is watching, the protection that matters most is the kind that still works after the fact.
+
+Start with the slices. Agents are good at something people find surprisingly hard: slicing work small. Before anything gets built, the pair has an agent break the story into steps that can each go live on their own, then argues about whether the slices make sense. Each slice becomes a piece one background agent can take, and small changes are easy to review, whoever wrote them.
+
+Then a way back. Agents are good at the instrumentation most teams never quite get right. They wrap new work in feature flags, add observability tied to how the business actually behaves, and rehearse rollback in that copy of billing from the last pitch until it's boring.
+
+Then a way to stay changeable. Agents are also good at noticing where a system is getting harder to change: have one go through the change history for the files that change most and break most, and bring the pair a shortlist. The pair decides what to tidy, and when.
+
+And finally, a way to learn. Some of the spare capacity goes into finding out what customers actually want. Agents build three throwaway versions of the new invoicing screen, and the pair takes them to a customer that afternoon.
 
 Instead of watching every change, the pair used the agent to build a way back and a way to learn into the system, so they can let the agents run and still sleep at night.
 
