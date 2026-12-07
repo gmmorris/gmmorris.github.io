@@ -1,0 +1,87 @@
+---
+layout: post
+title: "A Skill Issue"
+subtitle: "Agents can build the foundations. They can't build the judgement to use them."
+categories: [Agentic-Extreme-Programming]
+tags: [extreme programming, lean, DORA, Agentic Engineering]
+icon: seedling
+description: "You can give an agent a skill that slices every story into thin vertical slices. If the engineers driving it don't understand why, they'll ask it for one big pull request anyway."
+# TODO: banner image
+# image-desc: ""
+# image: "/images/banners/"
+# image-desc-link: "/images/banners/"
+---
+Picture a team that's done everything right. They've read about small batches, they believe in them, and they've written it down where their agents would see it: a skill telling every agent to break work into thin vertical slices, each one small enough to review in a few minutes and safe enough to release on its own.
+
+The agent takes it to heart. Asked to build a new invoicing feature, it comes back with five tidy pull requests. The first added a field nobody could see yet. The second added a flag. The third wired up half a screen.
+
+And the engineer who asked for the feature looks at them and says: "This is impossible to review. Can you just do it all in one PR, so I can see the whole thing?"
+
+The agent, being an agent, happily obliges.
+
+The skill is perfect. It just isn't the agent that needs it.
+
+## Yes, use the agents
+
+I want to be clear about this before anything else, because [after my last post]({% post_url 2026-11-23-mind-the-plumbing %}) a question came up: if AI needs good foundations, does a team without them just have to wait? No. Agents are one of the best tools you'll ever have for building those foundations.
+
+Some of the things I've seen agents do, quickly and well:
+
+* Wrap characterisation tests around legacy code nobody dares touch, with mutation testing to prove those tests actually catch a change in behaviour.
+* Turn a runbook only one person understands into a pipeline anyone can run.
+* Bring a whole legacy system up in a dev container, fighting through every missing dependency so nobody else has to.
+* Move production credentials out of a config file and behind a fingerprint, without touching the legacy code that expects them.
+* Keep a team's glossary of domain terms honest, flagging code that uses "cancelled" to mean something different from what billing means by it.
+* Build three throwaway versions of a screen, so the team can put them in front of a customer the same afternoon.
+
+Some of that used to take me days. With an agent, it can take minutes.
+
+But every one of those is a *practice*, and the story at the top is what happens when you hand a practice to an agent and the people around it don't understand why it's there.
+
+## Every guardrail has an off switch
+
+Here's the uncomfortable pattern I keep running into. Whatever protection you build, someone can switch it off. And the people most likely to switch it off are the ones who don't understand what it's protecting them from.
+
+**Thin slices** are the example I started with. An agent can slice work beautifully. But a thin slice deliberately doesn't tell the whole story. It ships value, or at least learning, a piece at a time, and it's easy to review precisely because it's small. If you've never felt why that matters, a stack of small pull requests just looks like fragmentation, and you'll ask for the big one. Every time.
+
+**Tests** go the same way. An agent can write characterisation tests around legacy code in an afternoon. But the first time one of them fails after a change, someone has to decide whether the test is wrong or the change is. If they don't understand that the test is there to pin down what the code *does*, right or wrong, they'll "fix" the test. Now it pins down the bug.
+
+**Feature flags** are a gift to a team that knows how to use them, and a trap for one that doesn't. An agent will happily wrap every change in a flag. A team that doesn't understand gradual rollout will switch it on for every customer at once, and a team that doesn't understand flags as a debt will still have them all in the code two years later.
+
+**Checks** are only as good as the response to them. An agent can flag the code that misuses "cancelled". An engineer on a deadline can add a comment telling the check to ignore it.
+
+Even the **fingerprint** has a person on the other end of it. If approving production access becomes a reflex, the sensor is just a slower way of saying yes.
+
+None of this is the agent's fault. It's doing exactly what it was asked. And that's the problem: the agent will always do what it's asked, and the asking is still done by people.
+
+## You can't install the why
+
+It's tempting to think the answer is better skills. Write them more carefully, make them stricter, have them refuse to produce a big pull request. And sometimes that's worth doing. But it misses something.
+
+A skill can carry the *what*. It can't carry the *why*, and the why is the part that does the work when something unexpected happens. A team that understands why thin slices matter will slice well in situations no skill anticipated. A team that's only following the skill will stop the moment the skill gets in their way.
+
+There's a practical problem, too. From what I'm seeing, skills and instructions are surprisingly weak against what a model gravitates towards from its training: *instructions nudge, but training pulls*. A rule that nobody on the team really believes in won't hold up for long against an agent's habits, or a person's.
+
+And there's no single right answer to encode. The right slice for a team shipping software as a service isn't the right slice for one shipping packaged software that customers install themselves. The right amount of process for a regulated business isn't the right amount for a startup. A skill freezes one team's answer to one context. Judgement is what lets you find a new answer when the context changes.
+
+So whatever you encode, the people using it still need to understand it. Otherwise you haven't built a practice. You've built a suggestion.
+
+## Invest in the people
+
+None of this means agents can't help here. It means they're helping with a different job: not replacing understanding, but building it.
+
+**Make the why part of the work.** When an agent produces five small pull requests, that's a conversation, not a chore. Why is the first one invisible to users? What would go wrong if it shipped with the last one? Pairing is the best place for that conversation, because it happens while the decision is being made, not in a review three days later.
+
+**Use the agent as a tutor, not just a builder.** Agents are endlessly patient. Ask one *why* a slice is cut where it is, why a test pins down behaviour that looks wrong, what a flag is protecting. Kent Beck has written about [being coached by the genie](https://newsletter.kentbeck.com/p/augmented-coding-coached-by-the-genie) while he learns. The same goes for teams learning practices they've only ever read about.
+
+**Write the skills together.** If your agents follow a skill about slicing, the team should have argued about what goes in it. A skill the team wrote is a working agreement made executable. A skill someone dropped into the repo is a rule waiting to be worked around.
+
+**Notice when someone reaches for the off switch.** The engineer asking for one big pull request isn't being difficult. They're telling you something about what they don't yet understand, or about what their review process rewards. Both are worth knowing, and both are fixed by people, not prompts.
+
+## The agent was never the problem
+
+Go back to the team at the start. They don't have a tooling problem. Their skill works perfectly, and their agent did exactly what it was told, twice.
+
+What they have is a gap between the practice they'd written down and the understanding of the people using it. No agent can close that gap for you. But an agent can give your team the time, the examples and the patient explanations to close it themselves.
+
+Give the agent the skills. Give your people the reasons.
