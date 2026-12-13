@@ -11,11 +11,11 @@ description: "You can give an agent a skill that slices every story into thin ve
 # image: "/images/banners/"
 # image-desc-link: "/images/banners/"
 ---
-Picture a team that's done everything right. They've read about small batches, they believe in them, and they've written it down where their agents would see it: a skill telling every agent to break work into thin vertical slices, each one small enough to review in a few minutes and safe enough to release on its own.
+Picture a team that's done everything right. They've read about small batches, they believe in them, and they've written it down where their agents will see it: a skill telling every agent to break work into thin vertical slices, each one small enough to review in minutes and valuable enough to release on its own.
 
-The agent takes it to heart. Asked to build a new invoicing feature, it comes back with five tidy pull requests. The first added a field nobody could see yet. The second added a flag. The third wired up half a screen.
+The agent takes it to heart. Asked to rebuild the invoicing page, it comes back with three tidy pull requests. The first lets customers download last month's invoice as a PDF. The second adds a breakdown of what they were charged for. The third lets them choose where their invoices get emailed. Each one is useful to a customer the day it ships.
 
-And the engineer who asked for the feature looks at them and says: "This is impossible to review. Can you just do it all in one PR, so I can see the whole thing?"
+And the engineer who asked for the feature looks at them and says: "I can't review this in pieces. Can you just do it all in one PR, so I can see the whole thing?"
 
 The agent, being an agent, happily obliges.
 
@@ -23,7 +23,9 @@ The skill is perfect. It just isn't the agent that needs it.
 
 ## Yes, use the agents
 
-I want to be clear about this before anything else, because [after my last post]({% post_url 2026-11-23-mind-the-plumbing %}) a question came up: if AI needs good foundations, does a team without them just have to wait? No. Agents are one of the best tools you'll ever have for building those foundations.
+After I published [Mind the Plumbing]({% post_url 2026-11-23-mind-the-plumbing %}), an acquaintance raised a question: *do your practices have to mature before you can adopt AI, or can adopting AI help them mature?*
+
+My instinct is that it's the latter. Agents are one of the best tools you'll ever have for building the foundations you're missing.
 
 Some of the things I've seen agents do, quickly and well:
 
