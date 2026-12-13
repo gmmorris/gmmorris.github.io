@@ -13,7 +13,7 @@ description: "You can give an agent a skill that slices every story into thin ve
 ---
 Picture a team that's done everything right. They've read about small batches, they believe in them, and they've written it down where their agents will see it: a skill telling every agent to break work into thin vertical slices, each one small enough to review in minutes and valuable enough to release on its own.
 
-The agent takes it to heart. Asked to rebuild the invoicing page, it comes back with three tidy pull requests. The first lets customers download last month's invoice as a PDF. The second adds a breakdown of what they were charged for. The third lets them choose where their invoices get emailed. Each one is useful to a customer the day it ships.
+The agent takes it to heart. Asked to let customers pause their subscription, it comes back with three tidy pull requests. The first lets a customer pause for exactly one month, and billing skips their next invoice. The second lets them choose how long to pause for. The third resumes their subscription automatically and emails them a reminder the week before. Each one is useful to a customer the day it ships.
 
 And the engineer who asked for the feature looks at them and says: "I can't review this in pieces. Can you just do it all in one PR, so I can see the whole thing?"
 
