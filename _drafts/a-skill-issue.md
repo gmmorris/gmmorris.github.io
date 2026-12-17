@@ -32,13 +32,13 @@ Some of the things I've seen agents do, quickly and well:
 * Wrap characterisation tests around legacy code nobody dares touch, with mutation testing to prove those tests actually catch a change in behaviour.
 * Turn a runbook only one person understands into a pipeline anyone can run.
 * Bring a whole legacy system up in a dev container, fighting through every missing dependency so nobody else has to.
-* Move production credentials out of a config file and behind a fingerprint, without touching the legacy code that expects them.
-* Keep a team's glossary of domain terms honest, flagging code that uses "cancelled" to mean something different from what billing means by it.
+* Take the production credentials a legacy system expects to find in a plain config file, and move them into the laptop's password manager, so using them needs a person's fingerprint every time, without rewriting the legacy code.
+* Keep a team's glossary of domain terms honest, flagging new code that calls the same thing a "customer" in one place and a "client" in another.
 * Build three throwaway versions of a screen, so the team can put them in front of a customer the same afternoon.
 
 Some of that used to take me days. With an agent, it can take minutes.
 
-But every one of those is a *practice*, and the story at the top is what happens when you hand a practice to an agent and the people around it don't understand why it's there.
+But every one of those is a *practice*, and the story at the top is what happens when you hand a practice to an agent before the people using that agent understand the practice themselves.
 
 ## Every guardrail has an off switch
 
@@ -50,7 +50,7 @@ Here's the uncomfortable pattern I keep running into. Whatever protection you bu
 
 **Feature flags** are a gift to a team that knows how to use them, and a trap for one that doesn't. An agent will happily wrap every change in a flag. A team that doesn't understand gradual rollout will switch it on for every customer at once, and a team that doesn't understand flags as a debt will still have them all in the code two years later.
 
-**Checks** are only as good as the response to them. An agent can flag the code that misuses "cancelled". An engineer on a deadline can add a comment telling the check to ignore it.
+**Checks** are only as good as the response to them. An agent can flag the code that suddenly starts calling customers "clients". An engineer on a deadline can add a comment telling the check to ignore it.
 
 Even the **fingerprint** has a person on the other end of it. If approving production access becomes a reflex, the sensor is just a slower way of saying yes.
 
