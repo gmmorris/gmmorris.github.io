@@ -6,7 +6,7 @@ categories: [Agentic-Extreme-Programming]
 tags: [extreme programming, lean, DORA, Agentic Engineering]
 icon: seedling
 description: "You can give an agent a skill that slices every story into thin vertical slices. If the engineers driving it don't understand why, they'll ask it for one big pull request anyway."
-image-desc: "The Ducklings Take the Train"
+image-desc: "The Automaton Learns to Ride"
 image: "/images/banners/a-skill-issue.png"
 image-desc-link: "/images/banners/a-skill-issue.png"
 ---
