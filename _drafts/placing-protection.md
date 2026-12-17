@@ -46,7 +46,7 @@ Use AI to build a shared understanding. Picture a pair working on a piece of leg
 
 Instead of carrying the answer in their heads, the pair used the agent to build it into the system, where it keeps working for the whole team.
 
-*Protection placed:* "We all know why it works this way".
+*Protection placed:* ["We all know why it works this way"]({% post_url 2026-11-23-mind-the-plumbing %}#we-all-know-why-it-works-this-way).
 
 ### Second pitch: an agent in the IDE
 
@@ -67,7 +67,7 @@ And finally, the credentials. As befits a legacy system, billing still expects t
 
 Notice who did most of that work, and what the agent still isn't doing. It wrote the tests, drew the map, turned the runbook into a pipeline and locked the credentials behind a fingerprint, but the pair ran them. It's building the protection that will let you hand it the tools on the next pitch.
 
-*Protection placed:* "I can change this without fear", "I can hold a whole change in my head", "Whatever I finish today can go live today" and "Nothing I do reaches production by accident".
+*Protection placed:* ["I can change this without fear"]({% post_url 2026-11-23-mind-the-plumbing %}#i-can-change-this-without-fear), ["I can hold a whole change in my head"]({% post_url 2026-11-23-mind-the-plumbing %}#i-can-hold-a-whole-change-in-my-head), ["Whatever I finish today can go live today"]({% post_url 2026-11-23-mind-the-plumbing %}#whatever-i-finish-today-can-go-live-today) and ["Nothing I do reaches production by accident"]({% post_url 2026-11-23-mind-the-plumbing %}#nothing-i-do-reaches-production-by-accident).
 
 ### Third pitch: an agent that runs your tools
 
@@ -80,7 +80,7 @@ That fingerprint is what makes this pitch safe. With production out of reach, th
 
 Instead of everyone fighting the same setup, the pair watched the agent fight it once, and built what it learned into the system.
 
-*Protection placed:* "I can spin up the whole system in minutes".
+*Protection placed:* ["I can spin up the whole system in minutes"]({% post_url 2026-11-23-mind-the-plumbing %}#i-can-spin-up-the-whole-system-in-minutes).
 
 ### Fourth pitch: agents in the background
 
@@ -101,7 +101,7 @@ And finally, a way to learn. Some of the spare capacity goes into finding out wh
 
 Instead of watching every change, the pair used the agent to build a way back and a way to learn into the system, so they can let the agents run and still sleep at night.
 
-*Protection placed:* "If I'm wrong, I can undo it in minutes" and "If we're off track, we'll find out fast".
+*Protection placed:* ["If I'm wrong, I can undo it in minutes"]({% post_url 2026-11-23-mind-the-plumbing %}#if-im-wrong-i-can-undo-it-in-minutes) and ["If we're off track, we'll find out fast"]({% post_url 2026-11-23-mind-the-plumbing %}#if-were-off-track-well-find-out-fast).
 
 ### Fifth pitch: agents in the cloud
 
