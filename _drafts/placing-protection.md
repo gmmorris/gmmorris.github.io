@@ -126,11 +126,9 @@ Take a change an agent writes at 3am: a banner on the checkout page, nudging new
 
 Instead of deciding release by release whether to trust the agents, the team drew the line on purpose, and let the protection they'd already placed hold it.
 
-*Protection placed:* all of the above, kept in good repair.
-
 ## Practise the hard moves close to the ground
 
-Each pitch is a little more exposed than the last, but that doesn't make it a sequence you have to follow. Climbers will often rehearse a route's hardest moves close to the ground, where it's safe. Do the same. Being able to undo a change in minutes, or knowing nothing can reach production by accident, matters however you release software, whoever or whatever wrote it. If that's where your team is weakest, start there. Place the protection your context needs most, not the one the route above suggests next.
+Each pitch is a little more exposed than the last, but that doesn't make it a sequence you have to follow. Climbers will often rehearse a route's hardest moves close to the ground, where it's safe. Do the same. Being able to undo a change in minutes, or knowing nothing can reach production by accident, matters however you release software, whether authored by agent or human it. If that's where your team is weakest, start there. Place the protection your context call for the most, not the one the route above suggests next.
 
 ## Don't climb too far above your gear
 
