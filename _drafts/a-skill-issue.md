@@ -40,9 +40,9 @@ Some of that used to take me days. With an agent, it can take minutes.
 
 But every one of those is a *practice*, and the story at the top is what happens when you hand a practice to an agent before the people using that agent understand the practice themselves.
 
-## Every guardrail has an off switch
+## Every guardrail can be walked around
 
-Here's the uncomfortable pattern I keep running into. Whatever protection you build, someone can switch it off. And the people most likely to switch it off are the ones who don't understand what it's protecting them from.
+In my experience, any protection you build can be worked around, and the people most likely to work around it are the ones who don't understand what it's protecting them from.
 
 **Thin slices** are the example I started with. An agent can slice work beautifully. But a thin slice deliberately doesn't tell the whole story. It ships value, or at least learning, a piece at a time, and it's easy to review precisely because it's small. If you've never felt why that matters, a stack of small pull requests just looks like fragmentation, and you'll ask for the big one. Every time.
 
@@ -54,7 +54,7 @@ Here's the uncomfortable pattern I keep running into. Whatever protection you bu
 
 Even the **fingerprint** has a person on the other end of it. If approving production access becomes a reflex, the sensor is just a slower way of saying yes.
 
-None of this is the agent's fault. It's doing exactly what it was asked. And that's the problem: the agent will always do what it's asked, and the asking is still done by people.
+None of this is the agent's fault. It does exactly what it's asked, and the asking is still done by people.
 
 ## You can't install the why
 
@@ -78,7 +78,7 @@ None of this means agents can't help here. It means they're helping with a diffe
 
 **Write the skills together.** If your agents follow a skill about slicing, the team should have argued about what goes in it. A skill the team wrote is a working agreement made executable. A skill someone dropped into the repo is a rule waiting to be worked around.
 
-**Notice when someone reaches for the off switch.** The engineer asking for one big pull request isn't being difficult. They're telling you something about what they don't yet understand, or about what their review process rewards. Both are worth knowing, and both are fixed by people, not prompts.
+**Notice when someone walks around a guardrail.** The engineer asking for one big pull request isn't being difficult. They're telling you something about what they don't yet understand, or about what their review process rewards. Both are worth knowing, and both are fixed by people, not prompts.
 
 ## The agent was never the problem
 
