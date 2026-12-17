@@ -132,7 +132,7 @@ Your route won't look like mine, but three things hold on any rock.
 
 ### Practise the hard moves close to the ground
 
-Each pitch is a little more exposed than the last, but that doesn't make it a sequence you have to follow. Climbers often rehearse a route's hardest moves close to the ground, where a fall is cheap. Being able to undo a change in minutes, or knowing nothing can reach production by accident, matters whoever wrote the change. If that's where your team is weakest, start there. Protect against the fall you're most likely to take, not the next one on the map.
+Each pitch is a little more exposed than the last, but that doesn't make it a sequence you have to follow. Climbers often rehearse a route's hardest moves close to the ground, where a fall is cheap. Being able to undo a change in minutes, or knowing nothing can reach production by accident, matters whoever wrote the change. If that's where your team is weakest, start there. The route is a suggestion; Protect against the fall you're most likely to take, not the next one on the map.
 
 ### Don't climb too far above your gear
 
