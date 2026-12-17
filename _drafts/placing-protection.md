@@ -76,7 +76,13 @@ Now you're handing over the doing. The agent stops suggesting and starts acting:
 {% endcapture %}
 {% include highlight.html label="What you're handing over" content=risk_third %}
 
-That fingerprint is what makes this pitch safe. With production out of reach, the pair can let the agent loose on the laptop: starting Docker, installing what's missing, running migrations, trying again and again to bring the whole billing system up in a dev container. They watch every command as it scrolls past. Most of it is the agent hitting the same walls everyone hits setting up billing, except this time each fix gets written down: "oh, it needs the old queue running first" goes straight into the container setup. By the end, anyone can bring up a full copy of billing in minutes, with its own database, its own queues, and seeded data in the shape of production.
+The pair wants to start letting the agent run things: tests, scripts, migrations. The trouble is where it would run them. Billing is notoriously hard to set up locally, so most people test against the shared staging environment, and nobody wants an agent experimenting there.
+
+So the first job they give it is to build somewhere safe to work: the whole billing system, running in a dev container on the laptop. With the credentials now behind a fingerprint, the agent can't reach anything beyond the laptop unless one of them touches the sensor, so they can let it loose: starting Docker, installing what's missing, running migrations, failing and trying again.
+
+Most of what scrolls past is familiar. The agent hits the same walls everyone hits setting billing up. The difference is that every fix gets written down. When it discovers that billing won't start without the old message queue running, that goes straight into the container setup instead of into someone's memory.
+
+By the end of the afternoon, anyone on the team, and any agent, can bring up a full copy of billing in minutes, with its own database, its own queues and test data shaped like production. From now on, when the agent runs something, it runs it there.
 
 Instead of everyone fighting the same setup, the pair watched the agent fight it once, and built what it learned into the system.
 
