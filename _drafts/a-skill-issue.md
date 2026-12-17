@@ -6,10 +6,9 @@ categories: [Agentic-Extreme-Programming]
 tags: [extreme programming, lean, DORA, Agentic Engineering]
 icon: seedling
 description: "You can give an agent a skill that slices every story into thin vertical slices. If the engineers driving it don't understand why, they'll ask it for one big pull request anyway."
-# TODO: banner image
-# image-desc: ""
-# image: "/images/banners/"
-# image-desc-link: "/images/banners/"
+image-desc: "The Master and the Apprentice"
+image: "/images/banners/a-skill-issue.png"
+image-desc-link: "/images/banners/a-skill-issue.png"
 ---
 Picture a team that's done everything right. They've read about small batches, they believe in them, and they've written it down where their agents will see it: a skill telling every agent to break work into thin vertical slices, each one small enough to review in minutes and valuable enough to release on its own.
 
