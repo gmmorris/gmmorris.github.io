@@ -21,19 +21,19 @@ Nobody waits at the bottom of the cliff until every piece of protection is in pl
 
 In [A Skill Issue]({{ skill_issue.url }}), I wrote that agents are one of the best tools you'll ever have for building the foundations your team is missing, and that those foundations only hold if the people using them understand why they're there. What I left open is *which* foundations to build, and *when*.
 
-It's tempting to treat that as a speed limit: build all the foundations first, and only then start using agents in earnest. But that's waiting at the bottom of the cliff. The foundations are what let you go faster without falling off, and the agents are how you build them. So my answer is the climber's: climb, and place protection as you go.
+It's tempting to treat that as a speed limit: build all the foundations first, and only then start using agents in earnest. But that's waiting at the bottom of the cliff. The foundations are what let you go faster without falling off, and the agents are how you build them. So my answer is the same as the climber's — climb, and place protection as you go.
 
 ## Pitch by pitch
 
-In [Mind the Plumbing]({% post_url 2026-11-23-mind-the-plumbing %}), I mapped the *confidences* a team needs against how much it hands to agents, from autocomplete at the centre to autonomous agents in the cloud at the edge.
+In [Mind the Plumbing]({% post_url 2026-11-23-mind-the-plumbing %}), I mapped out the *confidences* a team needs against the degree of agency they can afford to hand over to an agent. From autocomplete at the centre to autonomous agents in the cloud at the edge.
 
 ![The confidences placed on five rings of agentic engineering, from autocomplete at the centre to agents in the cloud at the edge, each on the ring where agents start to depend on it](/images/2026/11/mind-the-plumbing-agentic.svg)
 
-It's easy to read that diagram as a set of gates: collect the right confidences, and only then are you allowed out to the next ring. That's on me. A map of what each level depends on says nothing about how you get there, and the answer is that you get there by using the ring you're already on.
+It's easy to read that diagram as a set of gates: collect the right confidences, and only then are you allowed out to the next ring. That's on me. A map of what each level depends on says nothing about how you get there, and the answer is that **you can get there by using the ring you're already on**.
 
-Read those rings as pitches on a climb instead. Each pitch is a level of adoption you can work at safely, given the protection below you. Each one is where you place the protection you'll need to climb the next. You can choose to climb above your gear, as far as your appetite for risk takes you.
+Read those rings as pitches on a climb instead. Each pitch is a level of adoption you can work at safely, given the protection below you. Each one is where you place the protection you'll need to climb the next. You can choose to climb above your gear, as far as your risk appetite takes you.
 
-The route below is *a* route, based on the route I've taken with my teams, or seen colleagues take: your rock is different from mine, and so is your gear, so you should pick your own route.
+The route below is *a* route, not *the* route. It's based on the route my teams, and colleagues' teams, have taken. Your rock face is different to mine, and so is your gear, so you should pick your own route.
 
 ### First pitch: autocomplete and chat
 
@@ -42,7 +42,7 @@ On this pitch, you're handing over the typing, and some of the asking. The risk 
 {% endcapture %}
 {% include highlight.html label="What you're handing over" content=risk_first %}
 
-Use AI to build a shared understanding. Picture a pair working on a piece of legacy billing code that neither of them has touched before. They ask the agent to walk them through it. Part of the answer sounds a bit off, and they're not sure why, so they ask the room. Someone turns round: "Oh, cancelled customers still pay. In billing, 'cancelled' means their subscription won't renew, not that they've left already." No agent was going to tell them that, but an agent can help them make sure nobody has to ask again. The pair has it draft an Architecture Decision Record on the spot, and add "cancelled" to the team's glossary of domain terms. That glossary is the kind of artefact teams have always started and never kept up: keeping it true to the code was simply too much manual effort. For now, the check runs on their own laptops: a Git hook, or a skill their agent follows, that flags any new code using a term the glossary doesn't know, or a known one to mean something else. Later, once agents run on their own, the same check moves into CI.
+**Use AI to build a shared understanding**. Picture a pair working on a piece of legacy billing code that neither of them has touched before. They ask the agent to walk them through it. Part of the answer sounds a bit off, and they're not sure why, so they ask the room. Someone turns round: "Oh, cancelled customers still pay. In billing, 'cancelled' means their subscription won't renew, not that they've left already." No agent was going to tell them that, but an agent can help them make sure nobody has to ask again. The pair has it draft an Architecture Decision Record on the spot, and add "cancelled" to the team's glossary of domain terms. That glossary is the kind of artefact teams have always started and never kept up: keeping it true to the code was simply too much manual effort. For now, the check runs on their own laptops: a Git hook, or a skill their agent follows, that flags any new code using a term the glossary doesn't know, or a known one to mean something else. Later, once agents run on their own, the same check moves into CI.
 
 Instead of carrying the answer in their heads, the pair used the agent to build it into the system, where it keeps working for the whole team.
 
