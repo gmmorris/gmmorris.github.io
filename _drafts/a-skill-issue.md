@@ -44,7 +44,7 @@ But every one of those is a *practice*, and the story at the top is what happens
 
 In my experience, any protection you build can be worked around, and the people most likely to work around it are the ones who don't understand what it's protecting them from.
 
-**Thin slices** are the example I started with. An agent can slice work beautifully. But a thin slice deliberately doesn't tell the whole story. It ships value, or at least learning, a piece at a time, and it's easy to review precisely because it's small. If you've never felt why that matters, a stack of small pull requests just looks like fragmentation, and you'll ask for the big one. Every time.
+**Thin slices** are the example I started with. An agent can slice work beautifully. But thin slices exist so you can work *iteratively*: each slice is a complete, working version of the feature that you can learn from, and the next one evolves it. Without that understanding, it's easy to hear *incrementally* instead, building the feature in parts that only make sense together. Then a stack of small pull requests feels like fragments rather than evolution, and when things feel fragmented, the instinct is to put them back together. So you ask for the big one. If you don't understand why you're doing a practice, you won't keep doing it.
 
 **Tests** go the same way. An agent can write characterisation tests around legacy code in an afternoon. But the first time one of them fails after a change, someone has to decide whether the test is wrong or the change is. If they don't understand that the test is there to pin down what the code *does*, right or wrong, they'll "fix" the test. Now it pins down the bug.
 
