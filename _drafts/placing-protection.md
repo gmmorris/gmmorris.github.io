@@ -103,7 +103,7 @@ The pair tries it on their next feature: letting customers pause their subscript
 
 **How do you know if something's gone wrong?** Nobody is watching the agents, so problems will surface in production, not on screen. The agents wrap each slice in a feature flag and add monitoring for what billing actually cares about: invoices issued, payments taken, subscriptions paused and resumed. If paused customers start getting charged, an alert says so before support does.
 
-**And how do you get back?** When that alert fires, whoever's on call never saw the change being written, so undoing it can't depend on understanding it. Switching off the flag has to be enough, and the only way to know it is to try it. So before each slice goes live, an agent switches its flag off and on again in the copy of billing from the last pitch, and the pair checks that everything still works.
+**And how do you get back?** When that alert fires, whoever's on call never saw the change being written, so undoing it can't depend on understanding it. Switching off the flag has to be enough, so it gets tested as carefully as switching it on. Before each slice goes live, an agent runs it in the containerised copy of billing from the last pitch, with the flag on and with it off, and checks that either way, every test passes and the spans show up properly in observability.
 
 One more agent gets a standing job: every week, it reads the change history and brings the pair a shortlist of the places that are getting harder to change. The pair decides what to tidy, and when.
 
