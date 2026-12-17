@@ -120,7 +120,9 @@ And finally, you hand over the whole loop. Agents take work from request to prod
 
 Which changes can agents ship without a person looking? Teams draw that line in very different places: one lets agents ship changes to its billing engine, another keeps them to button colours and copy. Both can be right, as long as the line is drawn on purpose. Agents can help draw it with evidence rather than gut feel: have one read your incident history and failed changes, and draft a map of where changes tend to hurt.
 
-Holding that line takes surprisingly little that's new. The protection placed on the lower pitches does the same job it always did; the difference is that nobody's watching when it does it. The pipeline that replaced the runbook now decides which changes go straight out and which wait for a person. The checks that began as hooks on the pair's laptops now run on every change, whoever wrote it.
+Holding that line takes surprisingly little that's new. The protection placed on the lower pitches does the same job it always did; the difference is that nobody's watching when it does it.
+
+Take a change an agent writes at 3am: a banner on the checkout page, nudging new customers towards an annual plan. It passes every test and touches nothing on the wrong side of the line, so the pipeline sends it out behind a flag to a handful of customers. But the agent doesn't walk away. For the next half hour it watches the observability, and annual sign-ups do tick up, but sign-ups overall are falling: faced with the bigger number, some people are leaving without buying anything. So it switches the flag off, watches sign-ups recover, and leaves the pair a note to find with their morning coffee.
 
 Instead of deciding release by release whether to trust the agents, the team drew the line on purpose, and let the protection they'd already placed hold it.
 
