@@ -118,9 +118,11 @@ And finally, you hand over the whole loop. Agents take work from request to prod
 {% endcapture %}
 {% include highlight.html label="What you're handing over" content=risk_fifth %}
 
-Knowing what's going out, and how. Teams will draw this line in very different places: one lets agents ship changes to its billing engine, another keeps them to button colours and copy. Both can be right, as long as the line is drawn on purpose. Agents can help draw it with evidence rather than gut feel: have one read your incident history and failed changes, and draft a map of where changes tend to hurt. They can build the machinery, too: rules that send anything touching the risky areas to a person, whoever wrote it; rollouts that start with a handful of customers and roll themselves back when the numbers move the wrong way; and a plain note with every release saying what changed, why, and who asked for it. This is also where the earlier protection pays off: the glossary and map checks that started life as hooks on the pair's laptops now run in CI on every change, catching the code that crosses a line or misuses a word before any person would have looked. The team decides where the line sits, and moves it as the evidence builds.
+Which changes can agents ship without a person looking? Teams draw that line in very different places: one lets agents ship changes to its billing engine, another keeps them to button colours and copy. Both can be right, as long as the line is drawn on purpose. Agents can help draw it with evidence rather than gut feel: have one read your incident history and failed changes, and draft a map of where changes tend to hurt.
 
-Instead of deciding release by release whether to trust the agents, the team used them to build the rules and the evidence into the system, so the line is drawn once, and everyone can see it.
+Holding that line takes surprisingly little that's new. The protection placed on the lower pitches does the same job it always did; the difference is that nobody's watching when it does it. The pipeline that replaced the runbook now decides which changes go straight out and which wait for a person. The checks that began as hooks on the pair's laptops now run on every change, whoever wrote it.
+
+Instead of deciding release by release whether to trust the agents, the team drew the line on purpose, and let the protection they'd already placed hold it.
 
 *Protection placed:* all of the above, kept in good repair.
 
