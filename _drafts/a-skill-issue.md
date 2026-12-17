@@ -66,7 +66,7 @@ There's a practical problem, too. From what I'm seeing, skills and instructions 
 
 **And there's no universal right answer to encode.** The right vertical slice for a team shipping software as a service isn't the right slice for one shipping packaged software. The right amount of process for a regulated business isn't the right amount for a startup. A skill freezes one team's answer to one context. Judgement is what lets you find a new answer when the context changes.
 
-So whatever you encode, the people using it still need to understand it. Otherwise you haven't built a practice. You've built a suggestion.
+So whatever you encode, the people using it still need to understand it. Otherwise you haven't built a habit. You've built a nag.
 
 ## Invest in the people
 
