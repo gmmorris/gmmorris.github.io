@@ -95,17 +95,19 @@ Here, you're handing over your attention. Several agents work in parallel while 
 {% endcapture %}
 {% include highlight.html label="What you're handing over" content=risk_fourth %}
 
-This is another big pitch, and an inflection point. Until now, you've been working with an agent; from here, you're managing several, and you're no longer watching what they do. So the protection that matters most is the kind that still works after the fact.
+This is another big pitch, and an inflection point. Until now, you've been working with an agent; from here, you're managing several, and you're no longer watching what they do.
 
-Start with the slices. Agents are good at something people find surprisingly hard: slicing work small. Before anything gets built, the pair has an agent break the story into steps that can each go live on their own, then argues about whether the slices make sense. That argument matters more than the slices: it's how the pair learns why they're cut where they are, so nobody asks for the one big pull request later. Each slice becomes a piece one background agent can take, and small changes are easy to review, whoever wrote them.
+The pair tries it on their next feature: letting customers pause their subscription. Instead of building it together with one agent, they'll hand it to three running in the background, and come back to review what they've done. That raises questions they've never had to answer, because until now they were watching every step.
 
-Then a way back. Agents are good at the instrumentation most teams never quite get right. They wrap new work in feature flags, add observability tied to how the business actually behaves, and rehearse rollback in that copy of billing from the last pitch until it's boring.
+**How do you split the work?** Three agents on one big change will trip over each other, and produce a pull request nobody can review. So first, agents build three throwaway versions of the pause screen, and the pair takes them to a customer that afternoon. What they learn shapes the slices: pause for a month, then choose how long, then resume automatically. The pair argues about those slices before anything is built, because that argument is how they learn why the slices are cut where they are. Each slice becomes a job for one background agent, and a change small enough to review properly when the pair gets back to it.
 
-Then a way to stay changeable. Agents are also good at noticing where a system is getting harder to change: have one go through the change history for the files that change most and break most, and bring the pair a shortlist. The pair decides what to tidy, and when.
+**How do you know if something's gone wrong?** Nobody is watching the agents, so problems will surface in production, not on screen. The agents wrap each slice in a feature flag and add monitoring for what billing actually cares about: invoices issued, payments taken, subscriptions paused and resumed. If paused customers start getting charged, an alert says so before support does.
 
-And finally, a way to learn. Some of the spare capacity goes into finding out what customers actually want. Agents build three throwaway versions of the new invoicing screen, and the pair takes them to a customer that afternoon.
+**And how do you get back?** When that alert fires, whoever's on call never saw the change being written, so undoing it can't depend on understanding it. Switching off the flag has to be enough, and the only way to know it is to try it. So before each slice goes live, an agent switches its flag off and on again in the copy of billing from the last pitch, and the pair checks that everything still works.
 
-Instead of watching every change, the pair used the agent to build a way back and a way to learn into the system, so they can let the agents run and still sleep at night.
+One more agent gets a standing job: every week, it reads the change history and brings the pair a shortlist of the places that are getting harder to change. The pair decides what to tidy, and when.
+
+Instead of watching every change, the pair built ways to split the work, spot trouble and back out of it into the system, so they can let the agents run and still sleep at night.
 
 *Protection placed:* ["If I'm wrong, I can undo it in minutes"]({% post_url 2026-11-23-mind-the-plumbing %}#if-im-wrong-i-can-undo-it-in-minutes) and ["If we're off track, we'll find out fast"]({% post_url 2026-11-23-mind-the-plumbing %}#if-were-off-track-well-find-out-fast).
 
