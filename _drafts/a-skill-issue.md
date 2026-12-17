@@ -58,13 +58,13 @@ None of this is the agent's fault. It does exactly what it's asked, and the aski
 
 ## You can't install the why
 
-It's tempting to think the answer is better skills. Write them more carefully, make them stricter, have them refuse to produce a big pull request. And sometimes that's worth doing. But it misses something.
+It's tempting to think the answer is better agent skills. Write them more carefully, make them stricter, have them refuse to produce a big pull request. And sometimes that's worth doing. But it misses something.
 
 A skill can carry the *what*. It can't carry the *why*, and the why is the part that does the work when something unexpected happens. A team that understands why thin slices matter will slice well in situations no skill anticipated. A team that's only following the skill will stop the moment the skill gets in their way.
 
-There's a practical problem, too. From what I'm seeing, skills and instructions are surprisingly weak against what a model gravitates towards from its training: *instructions nudge, but training pulls*. A rule that nobody on the team really believes in won't hold up for long against an agent's habits, or a person's.
+There's a practical problem, too. From what I'm seeing, skills and instructions are surprisingly weak against what a model gravitates towards from its training: **instructions nudge, but training pulls**. A rule that nobody on the team really believes in won't hold up for long against an agent's habits, or a person's.
 
-And there's no single right answer to encode. The right slice for a team shipping software as a service isn't the right slice for one shipping packaged software that customers install themselves. The right amount of process for a regulated business isn't the right amount for a startup. A skill freezes one team's answer to one context. Judgement is what lets you find a new answer when the context changes.
+**And there's no universal right answer to encode.** The right vertical slice for a team shipping software as a service isn't the right slice for one shipping packaged software. The right amount of process for a regulated business isn't the right amount for a startup. A skill freezes one team's answer to one context. Judgement is what lets you find a new answer when the context changes.
 
 So whatever you encode, the people using it still need to understand it. Otherwise you haven't built a practice. You've built a suggestion.
 
