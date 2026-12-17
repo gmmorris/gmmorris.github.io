@@ -72,9 +72,9 @@ So whatever you encode, the people using it still need to understand it. Otherwi
 
 None of this means agents can't help here. It means they're helping with a different job: not replacing understanding, but building it.
 
-**Make the why part of the work.** When an agent produces five small pull requests, that's a conversation, not a chore. Why is the first one invisible to users? What would go wrong if it shipped with the last one? Pairing is the best place for that conversation, because it happens while the decision is being made, not in a review three days later.
+**Make the why part of the work.** When an agent produces three small pull requests, that's a conversation, not a chore. What could you learn from the first one on its own? What would you lose by shipping all three together? Pairing is the best place for that conversation, because it happens while the decision is being made, not in a review three days later.
 
-**Use the agent as a tutor, not just a builder.** Agents are endlessly patient. Ask one *why* a slice is cut where it is, why a test pins down behaviour that looks wrong, what a flag is protecting. Kent Beck has written about [being coached by the genie](https://newsletter.kentbeck.com/p/augmented-coding-coached-by-the-genie) while he learns. The same goes for teams learning practices they've only ever read about.
+**Use the agent as a tutor, not just a builder.** Agents are endlessly patient, and they don't mind being asked the same question twice. Ask one *why* it cut a slice where it did, why a test pins down behaviour that looks wrong, what a flag is protecting. Better still, ask it to make the case against its own suggestion. The answers won't always be right, but working out which ones aren't is exactly the judgement you're trying to build.
 
 **Write the skills together.** If your agents follow a skill about slicing, the team should have argued about what goes in it. A skill the team wrote is a working agreement made executable. A skill someone dropped into the repo is a rule waiting to be worked around.
 
