@@ -74,16 +74,16 @@ None of this means agents can't help here. It means they're helping with a diffe
 
 **Make the why part of the work.** When an agent produces three small pull requests, that's a conversation, not a chore. What could you learn from the first one on its own? What would you lose by shipping all three together? Pairing is the best place for that conversation, because it happens while the decision is being made, not in a review three days later.
 
-**Ping-pong with the agent.** In ping-pong pairing, one person writes a failing test and the other makes it pass. Try it with an agent: you write the test, it writes the code. A test you wrote yourself is an opinion about what *should* happen, formed before the agent tells you what it thinks, and that gives you something to question it with. Agents are endlessly patient, so use that: ask why it cut a slice where it did, what a flag is protecting, and have it make the case against its own suggestion. The answers won't always be right, and working out which ones aren't is exactly the judgement you're trying to build. Saying so out loud is what XP calls courage, and it's a lot easier when the thing you're disagreeing with doesn't sulk.
+**Ping-pong with the agent.** In ping-pong pairing, one person writes a failing test and the other makes it pass. Try it with an agent: you write the test, it writes the code. A test you wrote yourself is an opinion about what *should* happen, formed before the agent tells you what it thinks, and that gives you something to question it with. Agents are endlessly patient, so use that: ask why it cut a slice where it did, what a flag is protecting, and have it make the case against its own suggestion. The answers won't always be right, and challenging these so you can work things out is exactly the kind judgement you're trying to build into your team. Challenging opinions is what XP refers to as *courage*, and it's a lot easier to build when the thing you're disagreeing with doesn't sulk.
 
 **Write the skills together.** If your agents follow a skill about slicing, the team should have argued about what goes in it. A skill the team wrote is a working agreement made executable. A skill someone dropped into the repo is a rule waiting to be worked around.
 
-**Notice when someone walks around a guardrail.** The engineer asking for one big pull request isn't being difficult. They're telling you something about what they don't yet understand, or about what their review process rewards. Both are worth knowing, and both are fixed by people, not prompts.
+**Notice when someone walks around a guardrail.** The engineer asking for one big pull request isn't being difficult. They're telling you something about what they don't yet understand, or about what their review process rewards. Both are worth knowing, and both are fixed by people learning, not by tweaking prompts.
 
 ## The agent was never the problem
 
-Go back to the team at the start. They don't have a tooling problem. Their skill works perfectly, and their agent did exactly what it was told, twice.
+Go back to the team from the start of this post. They don't have a tooling problem. Their agent and its skill are doing precisely what they're meant to.
 
-What they have is a gap between the practice they'd written down and the understanding of the people using it. No agent can close that gap for you. But an agent can give your team the time, the examples and the patient explanations to close it themselves.
+What they have is a gap between the practice they'd written down and the understanding of the people using it. A skills gap. No agent can close that gap for you. But an agent can give your team the time, the examples and the patient explanations to close it themselves.
 
-Give the agent the skills. Give your people the reasons.
+Give the agent the skills. Give your people the courage.
