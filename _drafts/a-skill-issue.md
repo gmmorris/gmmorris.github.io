@@ -32,7 +32,7 @@ Some of the things I've seen agents do, quickly and well:
 * Wrap characterisation tests around legacy code nobody dares touch, with mutation testing to prove those tests actually catch a change in behaviour.
 * Turn a runbook only one person understands into a pipeline anyone can run.
 * Bring a whole legacy system up in a dev container, fighting through every missing dependency so nobody else has to.
-* Take the production credentials a legacy system expects to find in a plain config file, and move them into the laptop's password manager, so using them needs a person's fingerprint every time, without rewriting the legacy code.
+* Move production credentials from a config file into the password manager, so using them takes a person's fingerprint.
 * Keep a team's glossary of domain terms honest, flagging new code that calls the same thing a "customer" in one place and a "client" in another.
 * Build three throwaway versions of a screen, so the team can put them in front of a customer the same afternoon.
 
