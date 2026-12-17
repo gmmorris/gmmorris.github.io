@@ -126,30 +126,28 @@ Take a change an agent writes at 3am: a banner on the checkout page, nudging new
 
 Instead of deciding release by release whether to trust the agents, the team drew the line on purpose, and let the protection they'd already placed hold it.
 
-## Practise the hard moves close to the ground
+## Wherever you climb
 
-Each pitch is a little more exposed than the last, but that doesn't make it a sequence you have to follow. Climbers will often rehearse a route's hardest moves close to the ground, where it's safe. Do the same. Being able to undo a change in minutes, or knowing nothing can reach production by accident, matters however you release software, whether authored by agent or human it. If that's where your team is weakest, start there. Place the protection your context call for the most, not the one the route above suggests next.
+Your route won't look like mine, but three things hold on any rock.
 
-## Don't climb too far above your gear
+### Practise the hard moves close to the ground
 
-Wherever you start, one rule holds. **Never climb too far above your last piece of protection.**
+Each pitch is a little more exposed than the last, but that doesn't make it a sequence you have to follow. Climbers often rehearse a route's hardest moves close to the ground, where a fall is cheap. Being able to undo a change in minutes, or knowing nothing can reach production by accident, matters whoever wrote the change. If that's where your team is weakest, start there. Protect against the fall you're most likely to take, not the next one on the map.
 
-A team that hands background agents its delivery before it can roll back in minutes is a long way above its last piece. So is a team running agents with production credentials because setting up proper access felt like a chore. They may get away with it for a while. Climbers often do, right up until they don't. But when they fall, they fall a long way, and the fall takes things with it.
+### Don't climb too far above your gear
 
-The good news is that you rarely need to stop climbing to place protection. Almost every piece I've described can be placed *with* the agents you're already using. That's the whole point: your AI adoption doesn't have to be capped by the maturity of your practices, if you use it to mature them.
+Whichever piece you start with, **never climb too far above your last piece of protection.** A team that hands background agents its delivery before it can roll back in minutes is a long way above its last piece. So is a team running agents with production credentials because setting up proper access felt like a chore. They may get away with it for a while. Climbers often do, right up until they don't.
 
-Just remember that a piece placed without understanding is a piece that pulls out of the rock when you fall on it. That was the point of [A Skill Issue]({{ skill_issue.url }}). The agent can place the gear, but the team has to know why it's there.
+The good news is that you rarely need to stop climbing to place protection, because almost every piece I've described can be placed *with* the agents you're already using. Your AI adoption doesn't have to be capped by the maturity of your practices, if you use it to mature them. Just remember that a piece placed without understanding pulls out of the rock when you fall on it. That was the point of [A Skill Issue]({{ skill_issue.url }}): the agent can place the gear, but the team has to know why it's there.
 
-## Someone has to hold the rope
+### Someone has to hold the rope
 
-An autonomous agent isn't so different from an autonomous engineer. The protection that lets you trust one is largely the protection that lets you trust the other.
+An autonomous agent isn't so different from an autonomous engineer: the protection that lets you trust one largely lets you trust the other. But one difference matters, and it's captured in a line [attributed to a 1979 IBM training slide](https://simonwillison.net/2025/Feb/3/a-computer-can-never-be-held-accountable/): *"A computer can never be held accountable, therefore a computer must never make a management decision."* When an agent makes a decision, it makes it in someone's name, and if you're the most senior person in the room, that someone is you. I've often been that person, and it's the lens I look at all of this through.
 
-There's one important difference, though, and it's the reason none of this can be handed over entirely. It's captured in a line [attributed to a 1979 IBM training slide](https://simonwillison.net/2025/Feb/3/a-computer-can-never-be-held-accountable/): *"A computer can never be held accountable, therefore a computer must never make a management decision."* You can't hold an agent accountable. When an agent makes a decision in the cloud, it makes it in someone else's name, and if you're the most senior person in the room, that someone is you. In recent years, I've often been the most senior person in the room, and that's the lens I look at all of this through.
+That's why nobody should climb alone. In XP, the belayer is your pair: the person watching the piece you've just placed and saying "I wouldn't put my weight on that." An agent can carry the rack all day, but it can't hold the rope.
 
-**Nobody should climb alone.** In XP, the belayer is your pair: the person watching the piece you've just placed and saying "I wouldn't put my weight on that." An agent can carry the rack all day, but it can't hold the rope.
+And some protection only people can place. I haven't found anything an agent can do to build ["I can say when something's wrong"]({% post_url 2026-11-23-mind-the-plumbing %}#i-can-say-when-somethings-wrong) or ["We'll be better next week than we were last week"]({% post_url 2026-11-23-mind-the-plumbing %}#well-be-better-next-week-than-we-were-last-week), and I'm not sure I'd want it to. They rest on trust and psychological safety, built slowly between people, and they matter more as agents do more, because they're how a team notices when the agents are leading it astray. An agent wired into your observability, bug reports and board can sharpen a retro, but it can't have the conversation for you.
 
-**Some protection only people can place.** For two of the confidences on my map, "I can say when something's wrong" and "We'll be better next week than we were last week", I haven't found anything an agent can do to help build them, and I'm not sure I'd want it to either. They rest on trust and psychological safety, and those are built between people, slowly, by how they treat each other. If anything, they matter more as agents do more, because they're how a team notices when the agents are leading it astray. The most an agent can do is support them. Wire one up to your observability, your bug reports, your board and your Slack, and a team can ask it questions in the middle of a retro instead of arguing from memory. It sharpens the conversation; it doesn't have it for you.
-
-So place protection as you climb, and let the agents carry the gear. They can help you place it, and help keep it there. But every route is different rock, and someone has to look at the rock in front of them and decide where each piece goes. That's judgement, and I wouldn't delegate it if I were you.
+So place protection as you climb, and let the agents carry the gear. But every route is different rock, and someone has to look at the rock in front of them and decide where each piece goes. That's judgement, and I wouldn't delegate it if I were you.
 
 Climb on.
