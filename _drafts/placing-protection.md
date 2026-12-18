@@ -142,12 +142,12 @@ The good news is that you rarely need to stop climbing to place protection, beca
 
 ### Someone has to hold the rope
 
-An autonomous agent isn't so different from an autonomous engineer: the protection that lets you trust one largely lets you trust the other. But one difference matters, and it's captured in a line [attributed to a 1979 IBM training slide](https://simonwillison.net/2025/Feb/3/a-computer-can-never-be-held-accountable/): *"A computer can never be held accountable, therefore a computer must never make a management decision."* When an agent makes a decision, it makes it in someone's name, and if you're the most senior person in the room, that someone is you. I've often been that person, and it's the lens I look at all of this through.
+An agent can't be held accountable. A line [attributed to a 1979 IBM training slide](https://simonwillison.net/2025/Feb/3/a-computer-can-never-be-held-accountable/) put it best: *"A computer can never be held accountable, therefore a computer must never make a management decision."* Whatever an agent decides, it decides in someone's name, and if you're the most senior person in the room, that someone is you.
 
 That's why nobody should climb alone. In XP, the belayer is your pair: the person watching the piece you've just placed and saying "I wouldn't put my weight on that." An agent can carry the rack all day, but it can't hold the rope.
 
-And some protection only people can place. I haven't found anything an agent can do to build ["I can say when something's wrong"]({% post_url 2026-11-23-mind-the-plumbing %}#i-can-say-when-somethings-wrong) or ["We'll be better next week than we were last week"]({% post_url 2026-11-23-mind-the-plumbing %}#well-be-better-next-week-than-we-were-last-week), and I'm not sure I'd want it to. They rest on trust and psychological safety, built slowly between people, and they matter more as agents do more, because they're how a team notices when the agents are leading it astray. An agent wired into your observability, bug reports and board can sharpen a retro, but it can't have the conversation for you.
+Some protection only people can place, too. ["I can say when something's wrong"]({% post_url 2026-11-23-mind-the-plumbing %}#i-can-say-when-somethings-wrong) and ["We'll be better next week than we were last week"]({% post_url 2026-11-23-mind-the-plumbing %}#well-be-better-next-week-than-we-were-last-week) rest on trust, and trust is built slowly, between people. An agent can bring the data to a retro, but it can't have the conversation for you.
 
-So place protection as you climb, and let the agents carry the gear. But every route is different rock, and someone has to look at the rock in front of them and decide where each piece goes. That's judgement, and I wouldn't delegate it if I were you.
+Let the agents carry the gear, and help you place it. But someone has to look at the rock in front of them and decide where each piece goes. That's judgement, and I wouldn't delegate it if I were you.
 
 Climb on.
