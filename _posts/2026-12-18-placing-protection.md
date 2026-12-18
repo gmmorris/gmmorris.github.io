@@ -136,7 +136,7 @@ Each pitch is a little more exposed than the last, but that doesn't make it a se
 
 Whichever piece you start with, **never climb too far above your last piece of protection.** A team that hands background agents its delivery before it can roll back in minutes is a long way above its last piece. So is a team running agents with production credentials because setting up proper access felt like a chore. They may get away with it for a while. Climbers often do, right up until they don't.
 
-The good news is that you rarely need to stop climbing to place protection, because almost every piece I've described can be placed *with* the agents you're already using. Your AI adoption doesn't have to be capped by the maturity of your practices, if you use it to mature them. Just remember that a piece placed without understanding pulls out of the rock when you fall on it. That was the point of [A Skill Issue]({% post_url 2026-12-11-a-skill-issue %}): the agent can place the gear, but the team has to know why it's there.
+The good news is that you rarely need to stop climbing to place protection, because almost every piece I've described can be placed *with* the agents you're already using. **Your AI adoption doesn't have to be capped by the maturity of your practices, if you use it to mature them**. Just remember that a piece placed without understanding pulls out of the rock when you fall on it. That was the point of [A Skill Issue]({% post_url 2026-12-11-a-skill-issue %}): the agent can place the gear, but the team has to know why it's there.
 
 ### Someone has to hold the rope
 
