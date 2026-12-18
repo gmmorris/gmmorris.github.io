@@ -31,21 +31,30 @@
   }
 
   &__description {
-    margin: .75em auto 0;
-
-    p {
-      margin: 0 0 .6em;
-    }
-
-    max-width: 34em;
+    max-width: 36em;
+    margin: 1.5em auto 0;
+    text-align: left;
     font-family: $font-reading;
     font-size: $font-size-reading-small;
-    line-height: 1.5;
+    line-height: 1.6;
+
+    p {
+      margin: 0 0 1em;
+    }
+
+    // The opening line reads as a lede.
+    p:first-child {
+      font-size: 1.15em;
+      line-height: 1.5;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
   }
 
-
   &__meta {
-    margin: 1em 0 0;
+    margin: 1.5em 0 0;
     color: $color-gray;
     font-size: $font-size-small;
   }
