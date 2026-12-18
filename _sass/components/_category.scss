@@ -43,18 +43,6 @@
     line-height: 1.5;
   }
 
-  &__intro {
-    margin: 1em auto 0;
-    max-width: 34em;
-    font-family: $font-reading;
-    font-size: $font-size-medium;
-    line-height: 1.6;
-    color: $color-gray;
-
-    p {
-      margin: 0 0 .5em;
-    }
-  }
 
   &__meta {
     margin: 1em 0 0;
@@ -74,131 +62,6 @@
         color: $color-text;
       }
     }
-  }
-}
-
-// A vertical line with numbered stops, one per post.
-$timeline-marker: 32px;
-
-.c-timeline {
-  position: relative;
-  margin: $base-spacing-unit 0 0;
-  padding: 0;
-  list-style: none;
-
-  &::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    left: ($timeline-marker / 2) - 1px;
-    width: 2px;
-    background: $color-border;
-  }
-
-  &__year {
-    position: relative;
-    margin: $base-spacing-unit 0;
-    padding-left: $timeline-marker + $base-spacing-unit;
-    color: $color-gray;
-    font-size: $font-size-tiny;
-    letter-spacing: $global-letter-spacing;
-
-    span {
-      display: inline-block;
-      padding: .15em .6em;
-      border: 1px solid $color-border;
-      border-radius: 1em;
-      background: $bg-white;
-    }
-  }
-
-  &__item {
-    position: relative;
-    padding-left: $timeline-marker + $base-spacing-unit;
-    margin-bottom: double($base-spacing-unit);
-  }
-
-  &__marker {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: $timeline-marker;
-    height: $timeline-marker;
-    border-radius: 50%;
-    background: $color-text;
-    color: $color-white;
-    font-size: $font-size-small;
-    line-height: $timeline-marker;
-    text-align: center;
-  }
-
-  &__card {
-    display: flex;
-    flex-direction: column;
-    gap: $base-spacing-unit;
-
-    @include mq($from: tablet) {
-      flex-direction: row;
-      align-items: flex-start;
-    }
-  }
-
-  &__media {
-    flex: 0 0 auto;
-    display: block;
-
-    @include mq($from: tablet) {
-      width: 160px;
-    }
-  }
-
-  &__image {
-    display: block;
-    width: 100%;
-    aspect-ratio: 1 / 1;
-    object-fit: cover;
-    border-radius: 4px;
-
-    @include mq($until: tablet) {
-      aspect-ratio: 16 / 9;
-    }
-  }
-
-  &__body {
-    flex: 1 1 auto;
-    min-width: 0;
-  }
-
-  &__meta {
-    color: $color-gray;
-    font-size: $font-size-tiny;
-  }
-
-  &__title {
-    margin: .2em 0 0;
-    font-family: $font-sans-serif;
-    font-weight: $font-weight-medium;
-    font-size: $font-size-base;
-    line-height: 1.3;
-
-    a {
-      color: $color-text;
-    }
-  }
-
-  &__subtitle {
-    margin: .3em 0 0;
-    font-family: $font-sans-serif;
-    font-size: $font-size-medium;
-    line-height: 1.4;
-  }
-
-  &__excerpt {
-    margin: .5em 0 0;
-    color: $color-gray;
-    font-size: $font-size-small;
-    line-height: 1.5;
   }
 }
 
@@ -230,29 +93,6 @@ $timeline-marker: 32px;
       color: $color-gray;
     }
   }
-}
-
-// Mock-up variants (temporary)
-.c-featured {
-  display: flex; flex-wrap: wrap; gap: double($base-spacing-unit); align-items: center;
-  margin: $base-spacing-unit 0 double($base-spacing-unit); padding: double($base-spacing-unit);
-  background: $bg-gray; border-radius: 6px; color: $color-text;
-  &__image { flex: 0 0 360px; width: 360px; max-width: 100%; aspect-ratio: 1/1; object-fit: cover; border-radius: 4px; }
-  &__body { flex: 1 1 300px; }
-  &__label { color: $color-gray; font-size: $font-size-tiny; text-transform: uppercase; letter-spacing: $global-letter-spacing; }
-  &__title { margin: .2em 0 0; font-family: $font-sans-serif; font-weight: $font-weight-regular; font-size: $font-size-h2 * 1.4; line-height: 1.15; }
-  &__subtitle { margin: .4em 0 0; font-size: $font-size-reading-small; }
-  &__excerpt { margin: .8em 0 0; color: $color-gray; font-size: $font-size-medium; line-height: 1.5; }
-  &__meta { margin-top: 1em; color: $color-gray; font-size: $font-size-small; }
-}
-.c-contents {
-  margin: double($base-spacing-unit) 0 0; padding: 0; list-style: none; border-top: 1px solid $color-text;
-  &__item { display: flex; gap: $base-spacing-unit * 1.5; align-items: baseline; padding: $base-spacing-unit * 1.5 0; border-bottom: 1px solid $color-border; }
-  &__num { flex: 0 0 auto; font-family: $font-serif; font-size: 40px; line-height: 1; color: $color-gray; }
-  &__body { flex: 1 1 auto; }
-  &__title { margin: 0; font-family: $font-sans-serif; font-weight: $font-weight-medium; font-size: $font-size-base; a { color: $color-text; } }
-  &__excerpt { margin: .3em 0 0; color: $color-gray; font-size: $font-size-medium; line-height: 1.5; }
-  &__meta { flex: 0 0 auto; text-align: right; color: $color-gray; font-size: $font-size-tiny; line-height: 1.8; @include mq($until: tablet) { display: none; } }
 }
 
 // Zig-zag timeline: centre line, artwork and text swap sides each post.
