@@ -9,8 +9,6 @@ description: "Agents can build the foundations your team is missing, but which o
 image-desc: "The Leader and the Second"
 image: "/images/banners/placing-protection.png"
 ---
-{% assign skill_issue = site.posts | where: "title", "A Skill Issue" | first %}
-
 A lead climber doesn't start a route with the protection already in place. They tie into the rope, climb a few metres, and place a piece of gear into a crack. That's their protection. They clip the rope through it, and climb on. If they fall, they fall as far as that last piece, not all the way to the ground.
 
 Every piece they place is what makes the next stretch worth attempting. And the further a climber goes above their last piece, the longer and harder any fall becomes.
@@ -19,7 +17,7 @@ Nobody waits at the bottom of the cliff until every piece of protection is in pl
 
 ## Which piece, and when
 
-In [A Skill Issue]({{ skill_issue.url }}), I wrote that agents are one of the best tools you'll ever have for building the foundations your team is missing, and that those foundations only hold if the people using them understand why they're there. What I left open is *which* foundations to build, and *when*.
+In [A Skill Issue]({% post_url 2026-12-11-a-skill-issue %}), I wrote that agents are one of the best tools you'll ever have for building the foundations your team is missing, and that those foundations only hold if the people using them understand why they're there. What I left open is *which* foundations to build, and *when*.
 
 It's tempting to treat that as a speed limit: build all the foundations first, and only then start using agents in earnest. But that's waiting at the bottom of the cliff. The foundations are what let you go faster without falling off, and the agents are how you build them. So my answer is the same as the climber's — climb, and place protection as you go.
 
@@ -138,7 +136,7 @@ Each pitch is a little more exposed than the last, but that doesn't make it a se
 
 Whichever piece you start with, **never climb too far above your last piece of protection.** A team that hands background agents its delivery before it can roll back in minutes is a long way above its last piece. So is a team running agents with production credentials because setting up proper access felt like a chore. They may get away with it for a while. Climbers often do, right up until they don't.
 
-The good news is that you rarely need to stop climbing to place protection, because almost every piece I've described can be placed *with* the agents you're already using. Your AI adoption doesn't have to be capped by the maturity of your practices, if you use it to mature them. Just remember that a piece placed without understanding pulls out of the rock when you fall on it. That was the point of [A Skill Issue]({{ skill_issue.url }}): the agent can place the gear, but the team has to know why it's there.
+The good news is that you rarely need to stop climbing to place protection, because almost every piece I've described can be placed *with* the agents you're already using. Your AI adoption doesn't have to be capped by the maturity of your practices, if you use it to mature them. Just remember that a piece placed without understanding pulls out of the rock when you fall on it. That was the point of [A Skill Issue]({% post_url 2026-12-11-a-skill-issue %}): the agent can place the gear, but the team has to know why it's there.
 
 ### Someone has to hold the rope
 
