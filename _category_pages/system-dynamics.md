@@ -1,7 +1,7 @@
 ---
 category: System-Dynamics
 title: "System Dynamics"
-description: "My attempts to look at teams and ways of working as systems."
+description: "How I think about organisations as systems, shaped by the forces and feedback loops of how we choose to work."
 order: oldest
 ---
-My attempts to look at teams and ways of working as systems, starting with why distributed teams and Extreme Programming can seem so diametrically opposed.
+How I think about organisations as systems. Every way of working creates forces and feedback loops that shape how people behave, and part of leading a team is noticing which of those forces are pulling it off balance, and correcting for them.
