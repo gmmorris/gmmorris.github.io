@@ -8,7 +8,7 @@
       >
         <div class="c-post-hero__categories">
           {% for category in page.categories limit:1 %}
-          <a href="{{ site.baseurl }}/categories#{{ category }}"
+          <a href="{% include category-url.html category=category %}"
             >{{ category | replace: "-", " " }}</a
           >{% endfor %}
         </div>

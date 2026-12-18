@@ -1,0 +1,6 @@
+{%- comment -%}
+  URL for a category's landing page: {% include category-url.html category=post.categories.first %}
+  Falls back to the anchor on the all-categories page if no landing page exists yet.
+{%- endcomment -%}
+{%- assign cu_page = site.category_pages | where: "category", include.category | first -%}
+{%- if cu_page -%}{{ cu_page.url | prepend: site.baseurl }}{%- else -%}{{ site.baseurl }}/categories#{{ include.category }}{%- endif -%}

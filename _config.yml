@@ -33,6 +33,13 @@ plugins:
 include:
   - _pages
 
+# One landing page per category, rendered by _layouts/category.html.
+# File names are the slugified category, e.g. agentic-extreme-programming.md
+collections:
+  category_pages:
+    output: true
+    permalink: /categories/:name/
+
 exclude:
   - vendor
   - Gemfile
@@ -49,3 +56,8 @@ defaults:
       path: '_pages'
     values:
       permalink: /:basename:output_ext
+  - scope:
+      path: ''
+      type: category_pages
+    values:
+      layout: category

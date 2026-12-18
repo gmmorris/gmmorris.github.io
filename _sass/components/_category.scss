@@ -1,0 +1,228 @@
+/*------------------------------------*\
+  Components > Category landing page
+\*------------------------------------*/
+
+.c-category-hero {
+  padding: double($base-spacing-unit) 0 $base-spacing-unit;
+  text-align: center;
+
+  &__eyebrow {
+    display: inline-block;
+    color: $color-gray;
+    font-size: $font-size-tiny;
+    text-transform: uppercase;
+    letter-spacing: $global-letter-spacing;
+
+    @include attention() {
+      color: $color-text;
+    }
+  }
+
+  &__title {
+    margin: .25em 0 0;
+    font-family: $font-sans-serif;
+    font-weight: $font-weight-regular;
+    font-size: $font-size-h2;
+    line-height: 1.2;
+
+    @include mq($from: desktop) {
+      font-size: double($font-size-h2);
+    }
+  }
+
+  &__description {
+    margin: .75em auto 0;
+    max-width: 34em;
+    font-family: $font-reading;
+    font-size: $font-size-reading-small;
+    line-height: 1.5;
+  }
+
+  &__intro {
+    margin: 1em auto 0;
+    max-width: 34em;
+    font-family: $font-reading;
+    font-size: $font-size-medium;
+    line-height: 1.6;
+    color: $color-gray;
+
+    p {
+      margin: 0 0 .5em;
+    }
+  }
+
+  &__meta {
+    margin: 1em 0 0;
+    color: $color-gray;
+    font-size: $font-size-small;
+  }
+
+  &__back {
+    margin: double($base-spacing-unit) 0;
+    text-align: center;
+    font-size: $font-size-small;
+
+    a {
+      color: $color-gray;
+
+      @include attention() {
+        color: $color-text;
+      }
+    }
+  }
+}
+
+// A vertical line with numbered stops, one per post.
+$timeline-marker: 32px;
+
+.c-timeline {
+  position: relative;
+  margin: $base-spacing-unit 0 0;
+  padding: 0;
+  list-style: none;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: ($timeline-marker / 2) - 1px;
+    width: 2px;
+    background: $color-border;
+  }
+
+  &__year {
+    position: relative;
+    margin: $base-spacing-unit 0;
+    padding-left: $timeline-marker + $base-spacing-unit;
+    color: $color-gray;
+    font-size: $font-size-tiny;
+    letter-spacing: $global-letter-spacing;
+
+    span {
+      display: inline-block;
+      padding: .15em .6em;
+      border: 1px solid $color-border;
+      border-radius: 1em;
+      background: $bg-white;
+    }
+  }
+
+  &__item {
+    position: relative;
+    padding-left: $timeline-marker + $base-spacing-unit;
+    margin-bottom: double($base-spacing-unit);
+  }
+
+  &__marker {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: $timeline-marker;
+    height: $timeline-marker;
+    border-radius: 50%;
+    background: $color-text;
+    color: $color-white;
+    font-size: $font-size-small;
+    line-height: $timeline-marker;
+    text-align: center;
+  }
+
+  &__card {
+    display: flex;
+    flex-direction: column;
+    gap: $base-spacing-unit;
+
+    @include mq($from: tablet) {
+      flex-direction: row;
+      align-items: flex-start;
+    }
+  }
+
+  &__media {
+    flex: 0 0 auto;
+    display: block;
+
+    @include mq($from: tablet) {
+      width: 160px;
+    }
+  }
+
+  &__image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 4px;
+
+    @include mq($until: tablet) {
+      aspect-ratio: 16 / 9;
+    }
+  }
+
+  &__body {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  &__meta {
+    color: $color-gray;
+    font-size: $font-size-tiny;
+  }
+
+  &__title {
+    margin: .2em 0 0;
+    font-family: $font-sans-serif;
+    font-weight: $font-weight-medium;
+    font-size: $font-size-base;
+    line-height: 1.3;
+
+    a {
+      color: $color-text;
+    }
+  }
+
+  &__subtitle {
+    margin: .3em 0 0;
+    font-family: $font-sans-serif;
+    font-size: $font-size-medium;
+    line-height: 1.4;
+  }
+
+  &__excerpt {
+    margin: .5em 0 0;
+    color: $color-gray;
+    font-size: $font-size-small;
+    line-height: 1.5;
+  }
+}
+
+// The all-categories index.
+.c-category-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  &__item {
+    padding: $base-spacing-unit 0;
+    border-bottom: 1px solid $color-border;
+  }
+
+  &__title {
+    margin: 0;
+  }
+
+  &__description {
+    margin: .3em 0 0;
+  }
+
+  &__meta {
+    margin: .3em 0 0;
+    color: $color-gray;
+    font-size: $font-size-small;
+
+    a {
+      color: $color-gray;
+    }
+  }
+}

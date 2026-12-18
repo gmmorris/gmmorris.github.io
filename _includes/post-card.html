@@ -19,7 +19,7 @@
         <time class='c-post-card__date' datetime="{{ post.date | date_to_xmlschema }}" title="{{ post.date | date: '%d %b %Y' }}">{{ post.date | date: '%d %b %Y' }}</time>
         <div class='c-post-card__tags'>
           {% for tag in post.categories limit:1 %}
-          .  <a href='{{ site.baseurl }}/categories#{{ tag }}'>{{ tag | replace: "-", " " }}</a>
+          .  <a href='{% include category-url.html category=tag %}'>{{ tag | replace: "-", " " }}</a>
           {% endfor %}
         </div>
         <span class="c-reading-time__sep" aria-hidden="true">·</span>
