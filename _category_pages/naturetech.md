@@ -1,9 +1,9 @@
 ---
 category: NatureTech
 title: "NatureTech"
-description: "What co-founding NatureBound taught me about building technology for nature."
+description: "What I've learned about building technology for nature and agriculture."
 order: oldest
 ---
-What I learned co-founding NatureBound, a company tackling fragmented biodiversity data in agriculture, and leading multidisciplinary teams along the way.
+What I've learned about building technology for nature and agriculture, much of it as a co-founder of NatureBound, where we set out to tackle fragmented biodiversity data in agriculture.
 
-Some of it worked. Some of it taught me more by not working.
+It's a domain of wicked problems, messy data and multidisciplinary teams, and some of what I learned came from the things that didn't work.
