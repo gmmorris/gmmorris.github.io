@@ -2,7 +2,9 @@
 layout: post
 title:  "Structured Greping Of Structured Logging"
 date: 2019-03-01 22:16:08 +0100
-categories: [Tooling]
+categories: [Software-Craft]
+redirect_from:
+  - "/tooling/2019/03/01/structured-greping-of-structured-logging-using-grep-for-json/"
 tags: [structured-logs,JSON,grep,jq,logging]
 icon: terminal
 description: "Why I created a command-line JSON processor."

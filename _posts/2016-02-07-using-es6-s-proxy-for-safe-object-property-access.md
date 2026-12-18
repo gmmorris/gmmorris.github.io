@@ -2,7 +2,9 @@
 layout: post
 title:  "Using ES6's Proxy for safe Object property access"
 date:   2016-02-07 13:10:00 +0100
-categories: [Javascript]
+categories: [Software-Craft]
+redirect_from:
+  - "/javascript/2016/02/07/using-es6-s-proxy-for-safe-object-property-access/"
 tags: [javascript,proxy]
 icon: code
 description: "How to use the Javascript ES6 Proxy object to create a safe wrapper around an object in order to prevent an undefined exception"

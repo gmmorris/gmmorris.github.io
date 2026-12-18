@@ -1,7 +1,9 @@
 ---
 layout: post
 title:  "A Case Study of Two Extremes"
-categories: [System-Dynamics]
+categories: [Team-Dynamics]
+redirect_from:
+  - "/system-dynamics/2022/03/20/case-study-of-two-extremes/"
 tags: [organisational patterns, distributed, remote,extreme programming]
 icon: seedling
 description: "What is it that makes distributed teams and Extreme Programming teams seem so diametrically opposed"

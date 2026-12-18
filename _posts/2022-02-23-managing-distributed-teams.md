@@ -2,8 +2,9 @@
 layout: post
 title:  "Distributed by Design III: On Managing Distributed Teams"
 date: 2022-02-23 00:00:00
-categories: [Engineering-Management]
+categories: [Team-Dynamics]
 redirect_from:
+  - "/engineering-management/2022/02/23/managing-distributed-teams/"
   - "/engineering management/2022/02/23/managing-distributed-teams/"
 tags: [distributed,remote]
 icon: seedling

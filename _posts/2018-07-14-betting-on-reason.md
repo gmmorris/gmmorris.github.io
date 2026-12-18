@@ -2,7 +2,9 @@
 layout: post
 title:  "Betting On Reason"
 date:   2018-07-14 15:21:00 +0100
-categories: [Javascript]
+categories: [Software-Craft]
+redirect_from:
+  - "/javascript/2018/07/14/betting-on-reason/"
 tags: [javascript,reasonml,ocaml]
 icon: user-astronaut
 description: "Why I chose to bet on Javascript and why I'm now betting on ReasonML"
