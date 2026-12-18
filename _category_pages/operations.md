@@ -1,6 +1,7 @@
 ---
 category: Operations
 title: "Operations"
-description: "Stories from running software in production, on call and under pressure."
+description: "Stories from my time on call."
 order: oldest
 ---
+Stories from my time on call, including the day the entire US region screeched to a halt while I was primary.

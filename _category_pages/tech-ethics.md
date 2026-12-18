@@ -1,6 +1,7 @@
 ---
 category: Tech-Ethics
 title: "Tech Ethics"
-description: "Where personal ethics meet industry norms, and what engineers can do about it."
+description: "My thinking on what happens when personal ethics clash with industry norms."
 order: oldest
 ---
+My thinking on what happens when personal ethics clash with industry norms, and on whether engineers can be agents for change in the tech industry.

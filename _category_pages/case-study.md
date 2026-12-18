@@ -1,6 +1,7 @@
 ---
 category: Case-Study
 title: "Case Study"
-description: "Looking back at real projects: what we set out to do, how it went, and what I'd do differently."
+description: "A look back at projects I've led."
 order: oldest
 ---
+A look back at projects I've led, like rewriting a legacy Django application as a single-page Javascript app.

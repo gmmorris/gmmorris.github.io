@@ -27,11 +27,11 @@ layout: default
       <header class="c-category-hero">
         <a class="c-category-hero__eyebrow" href="{{ site.baseurl }}/categories">Category</a>
         <h1 class="c-category-hero__title">{{ page.title }}</h1>
-        {% if page.description %}
+        {% assign cat_intro = content | strip %}
+        {% if cat_intro != "" %}
+        <div class="c-category-hero__description">{{ cat_intro }}</div>
+        {% elsif page.description %}
         <p class="c-category-hero__description">{{ page.description }}</p>
-        {% endif %}
-        {% assign cat_intro = content | strip %}{% if cat_intro != "" %}
-        <div class="c-category-hero__intro">{{ cat_intro }}</div>
         {% endif %}
         <p class="c-category-hero__meta">
           {{ cat_posts.size }} {% if cat_posts.size == 1 %}post{% else %}posts{% endif %}

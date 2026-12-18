@@ -32,6 +32,11 @@
 
   &__description {
     margin: .75em auto 0;
+
+    p {
+      margin: 0 0 .6em;
+    }
+
     max-width: 34em;
     font-family: $font-reading;
     font-size: $font-size-reading-small;
@@ -225,4 +230,100 @@ $timeline-marker: 32px;
       color: $color-gray;
     }
   }
+}
+
+// Mock-up variants (temporary)
+.c-featured {
+  display: flex; flex-wrap: wrap; gap: double($base-spacing-unit); align-items: center;
+  margin: $base-spacing-unit 0 double($base-spacing-unit); padding: double($base-spacing-unit);
+  background: $bg-gray; border-radius: 6px; color: $color-text;
+  &__image { flex: 0 0 360px; width: 360px; max-width: 100%; aspect-ratio: 1/1; object-fit: cover; border-radius: 4px; }
+  &__body { flex: 1 1 300px; }
+  &__label { color: $color-gray; font-size: $font-size-tiny; text-transform: uppercase; letter-spacing: $global-letter-spacing; }
+  &__title { margin: .2em 0 0; font-family: $font-sans-serif; font-weight: $font-weight-regular; font-size: $font-size-h2 * 1.4; line-height: 1.15; }
+  &__subtitle { margin: .4em 0 0; font-size: $font-size-reading-small; }
+  &__excerpt { margin: .8em 0 0; color: $color-gray; font-size: $font-size-medium; line-height: 1.5; }
+  &__meta { margin-top: 1em; color: $color-gray; font-size: $font-size-small; }
+}
+.c-contents {
+  margin: double($base-spacing-unit) 0 0; padding: 0; list-style: none; border-top: 1px solid $color-text;
+  &__item { display: flex; gap: $base-spacing-unit * 1.5; align-items: baseline; padding: $base-spacing-unit * 1.5 0; border-bottom: 1px solid $color-border; }
+  &__num { flex: 0 0 auto; font-family: $font-serif; font-size: 40px; line-height: 1; color: $color-gray; }
+  &__body { flex: 1 1 auto; }
+  &__title { margin: 0; font-family: $font-sans-serif; font-weight: $font-weight-medium; font-size: $font-size-base; a { color: $color-text; } }
+  &__excerpt { margin: .3em 0 0; color: $color-gray; font-size: $font-size-medium; line-height: 1.5; }
+  &__meta { flex: 0 0 auto; text-align: right; color: $color-gray; font-size: $font-size-tiny; line-height: 1.8; @include mq($until: tablet) { display: none; } }
+}
+
+// Zig-zag timeline: centre line, artwork and text swap sides each post.
+$zz-marker: 36px;
+.c-zigzag {
+  position: relative;
+  max-width: 1040px;
+  margin: double($base-spacing-unit) auto 0;
+  padding: 0;
+  list-style: none;
+
+  &::before {
+    content: '';
+    position: absolute; top: 0; bottom: 0;
+    left: 50%; width: 2px; margin-left: -1px;
+    background: $color-border;
+    @include mq($until: tablet) { left: ($zz-marker / 2); }
+  }
+
+  &__year {
+    position: relative;
+    margin: double($base-spacing-unit) 0;
+    text-align: center;
+    color: $color-gray; font-size: $font-size-tiny; letter-spacing: $global-letter-spacing;
+    span { display: inline-block; padding: .2em .8em; border: 1px solid $color-border; border-radius: 1em; background: $bg-white; }
+    @include mq($until: tablet) { text-align: left; padding-left: $zz-marker + $base-spacing-unit; }
+  }
+
+  &__item {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr $zz-marker 1fr;
+    column-gap: double($base-spacing-unit);
+    align-items: center;
+    margin-bottom: double($base-spacing-unit) * 1.5;
+
+    @include mq($until: tablet) {
+      grid-template-columns: $zz-marker 1fr;
+      column-gap: $base-spacing-unit;
+      align-items: start;
+    }
+  }
+
+  &__media  { grid-column: 1; grid-row: 1; justify-self: end; width: 100%; max-width: 360px; }
+  &__marker { grid-column: 2; grid-row: 1; }
+  &__body   { grid-column: 3; grid-row: 1; }
+
+  &__item--flip &__media { grid-column: 3; justify-self: start; }
+  &__item--flip &__body  { grid-column: 1; text-align: right; }
+
+  @include mq($until: tablet) {
+    &__marker, &__item--flip &__marker { grid-column: 1; grid-row: 1 / span 2; }
+    &__media, &__item--flip &__media { grid-column: 2; grid-row: 1; justify-self: stretch; max-width: none; margin-bottom: $base-spacing-unit; }
+    &__body, &__item--flip &__body { grid-column: 2; grid-row: 2; text-align: left; }
+  }
+
+  &__image {
+    display: block; width: 100%;
+    aspect-ratio: 1 / 1; object-fit: cover; border-radius: 4px;
+    @include mq($until: tablet) { aspect-ratio: 16 / 9; }
+  }
+
+  &__marker {
+    position: relative; z-index: 1;
+    width: $zz-marker; height: $zz-marker; border-radius: 50%;
+    background: $color-text; color: $color-white;
+    font-size: $font-size-small; line-height: $zz-marker; text-align: center;
+  }
+
+  &__meta { color: $color-gray; font-size: $font-size-tiny; }
+  &__title { margin: .25em 0 0; font-family: $font-sans-serif; font-weight: $font-weight-medium; font-size: $font-size-h2; line-height: 1.2; a { color: $color-text; } }
+  &__subtitle { margin: .4em 0 0; font-family: $font-sans-serif; font-size: $font-size-reading-small; line-height: 1.4; }
+  &__excerpt { margin: .6em 0 0; color: $color-gray; font-size: $font-size-medium; line-height: 1.5; }
 }

@@ -1,6 +1,7 @@
 ---
 category: Tooling
 title: "Tooling"
-description: "The small tools I've built to make everyday engineering work a little easier."
+description: "Small tools I've built to scratch my own itches."
 order: oldest
 ---
+Small tools I've built to scratch my own itches, like a command-line processor for grepping structured logs.

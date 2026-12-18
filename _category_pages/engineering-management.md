@@ -1,6 +1,7 @@
 ---
 category: Engineering-Management
 title: "Engineering Management"
-description: "Lessons from leading and managing engineering teams."
+description: "What I've learned managing engineering teams."
 order: oldest
 ---
+What I've learned managing engineering teams, particularly teams spread across time zones.
